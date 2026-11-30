@@ -500,7 +500,7 @@ What tools, techniques, and specific effects heard in this recent release by Pho
 <strong>Lesson Plan Week 15</strong>
 <br><br>
 <!-- wk.15 lesson -->
-<strong>(tu)</strong> 12/1— TBD
+<strong>(tu)</strong> 12/1— Prof. Campion will demonstrate final updates to the Tool Chest to better support your production for the Final Project
 <br><br>
 
 <br><br>
