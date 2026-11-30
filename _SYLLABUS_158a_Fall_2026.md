@@ -505,7 +505,7 @@ What tools, techniques, and specific effects heard in this recent release by Pho
 
 <br><br>
 <!-- wk.15 lesson -->
-<strong>(th)</strong> 12/3 Final Project Support (demonstrations)
+<strong>(th)</strong> 12/3 CLASSROOM Mixer (Bagels, Coffee/Tea, and Conversation)
 </td>
 </tr>
 <!-- WEEK 16 -->
