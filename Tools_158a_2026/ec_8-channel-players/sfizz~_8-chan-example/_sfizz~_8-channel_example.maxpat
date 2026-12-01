@@ -9,7 +9,7 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 456.0, 121.0, 984.0, 533.0 ],
+        "rect": [ 114.0, 87.0, 984.0, 533.0 ],
         "boxes": [
             {
                 "box": {
@@ -194,8 +194,8 @@
                     "numinlets": 2,
                     "numoutlets": 16,
                     "outlettype": [ "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal" ],
-                    "patching_rect": [ 117.0, 267.0, 225.0, 22.0 ],
-                    "text": "sfizz~ 8-ch-spatial-test4.sfz @outputs 16"
+                    "patching_rect": [ 117.0, 267.0, 210.0, 22.0 ],
+                    "text": "sfizz~ My-Instrument.sfz @outputs 16"
                 }
             }
         ],

@@ -1,6 +1,15 @@
 # CNMAT sinusoids~ synth v26 · 128 partials
 
-Extract the folder and place it where you want to keep the synth. In Finder, open `patchers`, hold **Option–Command**, and drag **_ec_sinusoids_synth_v26_128_main.maxpat** to the top of the extracted folder. This creates an alias. You can rename the alias **Open V26**. Double-click the alias to play or edit the synth. Save in the synth window to update that same master. Send the original .maxpat for future edits. The runtime scripts and abstractions are beside the master, and the tutorial helper is beside its lesson. The CNMAT **sinusoids~** external must already be installed.
+Extract the whole ZIP and keep the launchers beside the `patchers` folder. You can move or rename the whole package.
+
+| Platform | Double-click |
+| --- | --- |
+| macOS | `Open_V26.maxpat` |
+| Windows 11 | `Open V26 (Windows).cmd` |
+
+On the Mac, open `Open_V26.maxpat` in Max 9. The launcher opens the master from its own folder. The **Open V26 synth** button lets you bring up the master again. On Windows, associate `.maxpat` files with Max 9 for the Windows launcher.
+
+Save edits in the synth window. Both launchers target `patchers/_ec_sinusoids_synth_v26_128_main.maxpat`. You can also open that file directly from Max 9 using **File > Open**. The runtime scripts and abstractions are beside the master, and the tutorial helper is beside its lesson. The CNMAT **sinusoids~** external must already be installed.
 
 ## Capacity and file compatibility
 
