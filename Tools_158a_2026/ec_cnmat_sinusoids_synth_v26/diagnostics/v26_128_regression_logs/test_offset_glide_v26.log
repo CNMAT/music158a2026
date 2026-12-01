@@ -1,0 +1,1 @@
+PASS: score commands through patch wiring to oscillator lanes, all four sequences in both modes, 0/7/1000 ms, mid-glide retarget and capture, cross-mode full-state morph. Frames: 153

@@ -63,6 +63,20 @@ function fixture(){
  return {c,h,events,errors,loaded,pump,command,tasks,setName(s){filename=s},name:()=>filename,dialogCount:()=>dialogs,saveTo(p){choice=p},openFrom(p){openChoice=p},asynchronous(){asyncDialogs=true}};
 }
 try{
+ test('Default All Stop survives New, real Save As, Open, compile and more sample additions',()=>{
+  const h=fixture(),p=path.join(temp,'All Stop instrument.sfz');h.command('new');
+  h.c.baseDir=temp;h.c.catalogDir=temp;h.c.files=['first.wav','second.wav'];
+  for(const name of h.c.files)fs.writeFileSync(path.join(temp,name),'test sample');
+  h.command('import_all');h.saveTo(p);h.command('saveas_dialog');
+  assert(fs.existsSync(p));const first=fs.readFileSync(p,'utf8');assert(first.includes('off_by=999\noff_mode=fast'));
+  assert(first.endsWith('sample=*silence\nend=-1\n'));assert.equal(h.c.C.regions(h.c.doc).length,2);
+  h.openFrom(p);h.command('open_dialog');assert(h.c.doc.allStopFooter);assert.equal(h.c.C.regions(h.c.doc).length,2);
+  h.c.catalogDir=temp;h.c.files=['first.wav'];h.command('import_newgroup');h.command('compile');h.command('save');
+  const final=fs.readFileSync(p,'utf8');assert.equal(final,h.c.C.source(h.c.doc));assert.equal(final.split('// ALL STOP — MIDI note 127').length,2);
+  assert(final.lastIndexOf('sample=first.wav')<final.indexOf('// ALL STOP — MIDI note 127'));
+  assert.equal(h.c.C.regions(h.c.doc).length,3);assert.equal(h.c.C.effective(h.c.doc,h.c.C.regions(h.c.doc)[2].id).lokey,'126');
+  assert.equal(fs.readFileSync(p+'.bak','utf8'),first);
+ });
  test('Filename selector does not accumulate during repeated commands',()=>{
   const h=fixture();for(let i=0;i<30;i++){h.command('compile');h.command('check')}
   assert.equal(h.c.fileName,'My-Instrument.sfz');assert.equal(h.name(),'My-Instrument.sfz');

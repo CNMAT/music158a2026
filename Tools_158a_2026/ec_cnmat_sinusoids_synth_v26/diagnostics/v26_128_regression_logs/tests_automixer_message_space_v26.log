@@ -1,0 +1,1 @@
+{"status":"PASS","assertions":512,"clickable_examples":21,"accepted_selectors":11,"readback_buses":7,"graph_messages":19946,"coverage":"all message selectors and aliases; examples send once; ordered recipes; fixed 5s cycles; passive readbacks; inlet forwarding; presentation/gallery bounds; peak-hold command and readback. Selective emulation, not native Max."}

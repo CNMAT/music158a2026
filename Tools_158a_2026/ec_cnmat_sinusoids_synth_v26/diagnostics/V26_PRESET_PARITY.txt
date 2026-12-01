@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "checks": 135,
+  "controls": 227,
+  "engines": 25,
+  "user_stores": 14,
+  "engine_requests": 441,
+  "dict_operations": 10837,
+  "limitations": [
+    "Actual v26 JS and manifest with simulated native UI, message outlets and Tasks. No DSP or native GUI execution."
+  ]
+}
+Passed direct count, spectrum, upper-offset window, 256-slot preset recall/jump/morph, offset filtering and hidden memory.
+Complete decoded v25 and v26 portable banks, both independent embedded A/B sounds, 26 slot occupancy states and times match.

@@ -3,6 +3,19 @@
    Supported structural headers: control/global/group/region. Unknown opcodes survive.
    Includes, macros and other headers stay in text mode; never flatten them silently. */
 var SfzCore = (function () {
+    var SAMPLE_SECTION='// Your Existing Sample Groups and Regions';
+    var STOP_HEADING='// ALL STOP — MIDI note 127';
+    var STOP_BODY='<group>\ngroup=999\noff_by=0\n\n<region>\nkey=127\ntrigger=attack\nsample=*silence\nend=-1\n';
+    // The known stop footer is kept outside editable sample blocks. This keeps
+    // imports, scope menus, display IDs and group copies independent of it.
+    // Only an exact terminal template (apart from whitespace/comments) is
+    // managed; custom SFZ text is never discarded or silently rewritten.
+    function newDocument() {
+        return parse('// New SFZ instrument\n// MIDI 127: All Stop (note-on, velocity 1-127).\n\n'+
+            '<global>\nvolume=0.0\nampeg_release=0.2\noff_by=999\noff_mode=fast\n\n'+
+            SAMPLE_SECTION+'\n\n'+STOP_HEADING+'\n'+STOP_BODY);
+    }
+    function maxSampleKey(d) {return d.allStopFooter?126:127;}
     function trim(s) { return String(s).replace(/^\s+|\s+$/g, ''); }
     function clone(x) { return JSON.parse(JSON.stringify(x)); }
     function mask(s) {
@@ -36,7 +49,17 @@ var SfzCore = (function () {
         return a;
     }
     function parse(s) {
-        s=String(s); var clean=mask(s).text, rx=/<([A-Za-z_][A-Za-z_0-9]*)>/g, q, marks=[],doc={preamble:'',nodes:[],next:1,blocked:[]};
+        s=String(s);var footer='',stop=/^\/\/ ALL STOP — MIDI note 127[ \t]*\r?\n/gm,match,last;
+        while((match=stop.exec(s)))last=match;
+        if(last){
+            var tail=s.substring(last.index+last[0].length);
+            if(trim(mask(tail).text).replace(/\s+/g,' ')===trim(STOP_BODY).replace(/\s+/g,' ')){
+                footer=s.substring(last.index);s=s.substring(0,last.index);
+                s=s.replace(/^\/\/ Your Existing Sample Groups and Regions[ \t]*\r?\n/m,'');
+            }
+        }
+        var clean=mask(s).text, rx=/<([A-Za-z_][A-Za-z_0-9]*)>/g, q, marks=[],doc={preamble:'',nodes:[],next:1,blocked:[]};
+        if(footer)doc.allStopFooter=footer;
         if(/^\s*#\s*(include|define)\b/m.test(clean) || /\$[A-Za-z_]/.test(clean))doc.blocked.push('Includes/macros require text mode.');
         while((q=rx.exec(clean)))marks.push({type:q[1],start:q.index,end:rx.lastIndex});
         doc.preamble=s.substring(0,marks.length?marks[0].start:s.length);
@@ -48,7 +71,20 @@ var SfzCore = (function () {
         }
         return doc;
     }
-    function source(d) {var s=d.preamble;for(var i=0;i<d.nodes.length;i++)s+=d.nodes[i].header+d.nodes[i].body;return s;}
+    function source(d) {
+        var s=d.preamble,section=false;
+        for(var i=0;i<d.nodes.length;i++){
+            if(d.allStopFooter&&!section&&/^(group|region)$/.test(d.nodes[i].type)){
+                s=s.replace(/\s*$/,'')+'\n\n'+SAMPLE_SECTION+'\n\n';section=true;
+            }
+            s+=d.nodes[i].header+d.nodes[i].body;
+        }
+        if(d.allStopFooter){
+            if(!section)s=s.replace(/\s*$/,'')+'\n\n'+SAMPLE_SECTION+'\n';
+            s=s.replace(/\s*$/,'')+'\n\n'+d.allStopFooter;
+        }
+        return s;
+    }
     function pretty(d) {
         if(d.blocked.length)return d;
         for(var ni=0;ni<d.nodes.length;ni++){
@@ -126,7 +162,7 @@ var SfzCore = (function () {
         key:[0,127,1],lokey:[0,127,1],hikey:[0,127,1],pitch_keycenter:[0,127,1],lovel:[1,127,1],hivel:[1,127,1],
         volume:[-144,24,0],pan:[-100,100,0],tune:[-100,100,0],transpose:[-127,127,1],pitch_keytrack:[-1200,1200,0],
         amp_veltrack:[-100,100,0],ampeg_delay:[0,100,0],ampeg_attack:[0,100,0],ampeg_hold:[0,100,0],ampeg_decay:[0,100,0],ampeg_sustain:[0,100,0],ampeg_release:[0,100,0],
-        loop_start:[0,4294967295,1],loop_end:[0,4294967295,1],offset:[0,4294967295,1],end:[0,4294967295,1],
+        loop_start:[0,4294967295,1],loop_end:[0,4294967295,1],offset:[0,4294967295,1],end:[-1,4294967295,1],
         delay:[0,100,0],count:[0,4294967295,1],seq_length:[1,100,1],seq_position:[1,100,1],
         group:[0,4294967295,1],off_by:[0,4294967295,1],lorand:[0,1,0],hirand:[0,1,0],
         cutoff:[0,100000,0],resonance:[0,40,0],locc64:[0,127,1],hicc64:[0,127,1],
@@ -190,7 +226,8 @@ var SfzCore = (function () {
         var out={},global=null,group=null,gid=0,groupNumber=0,i,j,n,o,lo,hi,u;
         function bucket(id,number) {
             if(!out[id])out[id]={group:id,used:[],free:[],available:[],regions:0,shared:0,invalid:[],
-                start:number===2?127:number===3?84:0,step:number===2||number===3?-1:1};
+                start:number===2?maxSampleKey(d):number===3?84:0,step:number===2||number===3?-1:1};
+            if(d.allStopFooter&&!out[id].used[127])out[id].used[127]=1;
             return out[id];
         }
         bucket(0);
@@ -207,7 +244,7 @@ var SfzCore = (function () {
         }
         for(i in out)if(out.hasOwnProperty(i)) {
             u=out[i];
-            for(j=0;j<128;j++){if(!u.used[j])u.free.push(j);else if(u.used[j]>1)u.shared++;}
+            for(j=0;j<=maxSampleKey(d);j++){if(!u.used[j])u.free.push(j);else if(u.used[j]>1)u.shared++;}
             // Group numbers follow the displayed <group> order, not private
             // block IDs. Group 3 stops at 0; it never wraps into 85..127.
             for(j=u.start;j>=0&&j<128;j+=u.step)if(!u.used[j])u.available.push(j);
@@ -224,7 +261,7 @@ var SfzCore = (function () {
     function freeKeys(d,groupId,count) {
         var u=keyUsage(d,groupId),free=u.available;
         if(count<1||Math.floor(count)!==count)throw new Error('Sample count must be a positive integer.');
-        if(count>free.length)throw new Error('Destination group has '+free.length+' available MIDI keys in its '+(u.step<0?u.start+' down to 0':'0 up to 127')+' placement range; '+count+' needed. No samples were added. Free keys or choose another group.');
+        if(count>free.length)throw new Error('Destination group has '+free.length+' available MIDI keys in its '+(u.step<0?u.start+' down to 0':'0 up to '+maxSampleKey(d))+' placement range; '+count+' needed. No samples were added. Free keys or choose another group.');
         return free.slice(0,count);
     }
     function duplicateRegion(d,id) {
@@ -279,6 +316,12 @@ var SfzCore = (function () {
         for(i=0;i<ids.length;i++) {
             n=ids[i];o=effective(d,n.id);var label='Region '+numbers[n.id]+': ';
             if(!o.sample)errors.push(label+'no sample assigned or inherited.');
+            if(d.allStopFooter){
+                if(midi(o.lokey===undefined?'0':o.lokey)<=127&&midi(o.hikey===undefined?'127':o.hikey)>=127)errors.push(label+'MIDI 127 is reserved for All Stop. Set the sample key range within 0-126.');
+                if(Number(o.off_by)!==999)warnings.push(label+'All Stop requires off_by=999; a local value or a different <global> overrides the default.');
+                if(o.off_mode!=='fast')warnings.push(label+'All Stop will use this region\'s release behavior; use off_mode=fast for an immediate stop.');
+                if(Number(o.group)===999)warnings.push(label+'group=999 is reserved for All Stop; playing this sample would stop other regions.');
+            }
             if(midi(o.lokey===undefined?'0':o.lokey)>midi(o.hikey===undefined?'127':o.hikey))errors.push(label+'low key exceeds high key.');
             if(Number(o.lovel===undefined?1:o.lovel)>Number(o.hivel===undefined?127:o.hivel))errors.push(label+'low velocity exceeds high velocity.');
             if(o.loop_start!==undefined&&o.loop_end!==undefined&&Number(o.loop_start)>Number(o.loop_end))errors.push(label+'loop start exceeds loop end.');
@@ -338,6 +381,6 @@ var SfzCore = (function () {
             map[sorted[i]]={lo:i?Math.floor((sorted[i-1]+sorted[i])/2)+1:0,hi:i<sorted.length-1?Math.floor((sorted[i]+sorted[i+1])/2):127};
         }return map;
     }
-    return {trim:trim,clone:clone,mask:mask,tokens:tokens,parse:parse,source:source,pretty:pretty,labelBlocks:labelBlocks,displayIds:displayIds,displayId:displayId,node:node,own:own,local:local,relations:relations,effective:effective,regions:regions,midi:midi,set:set,mapset:mapset,create:create,insertRegion:insertRegion,keyUsageAll:keyUsageAll,keyUsage:keyUsage,freeKeys:freeKeys,duplicateRegion:duplicateRegion,duplicateGroup:duplicateGroup,check:check,validValue:validValue,norm:norm,absolute:absolute,resolve:resolve,relative:relative,samplePath:samplePath,rebase:rebase,filenameRoot:filenameRoot,splitRanges:splitRanges};
+    return {newDocument:newDocument,maxSampleKey:maxSampleKey,trim:trim,clone:clone,mask:mask,tokens:tokens,parse:parse,source:source,pretty:pretty,labelBlocks:labelBlocks,displayIds:displayIds,displayId:displayId,node:node,own:own,local:local,relations:relations,effective:effective,regions:regions,midi:midi,set:set,mapset:mapset,create:create,insertRegion:insertRegion,keyUsageAll:keyUsageAll,keyUsage:keyUsage,freeKeys:freeKeys,duplicateRegion:duplicateRegion,duplicateGroup:duplicateGroup,check:check,validValue:validValue,norm:norm,absolute:absolute,resolve:resolve,relative:relative,samplePath:samplePath,rebase:rebase,filenameRoot:filenameRoot,splitRanges:splitRanges};
 }());
 if(typeof module!=='undefined' && module.exports)module.exports=SfzCore;

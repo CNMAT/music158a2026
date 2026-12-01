@@ -1,0 +1,2542 @@
+[
+ {
+  "stage": 1,
+  "file": "01_First_Sound_v26.maxpat",
+  "actions": [
+   {
+    "label": "Prepare lesson \u00b7 click the full recipe",
+    "command_box": "msetup",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop",
+     "fullreset",
+     "control Automixer bypass",
+     "control Auto_Level on 0",
+     "control Anchor_Mirror 0",
+     "control Anchor_Scale 1",
+     "control Micro_On 0",
+     "control Max_Drift 0",
+     "control Partial_Offset_On 0",
+     "control Partial_Distribution 0",
+     "control Retuning_Mode 0",
+     "control Retune_ms 100",
+     "control Source_Base_Hz 110",
+     "control Semitones 0",
+     "control Cents 0",
+     "control Offset_Hz 0",
+     "control Model_Gain 1",
+     "control Minimum_Hz 20",
+     "control Maximum_Hz 12000",
+     "control Cluster_Hz 0",
+     "control Post_Bypass 0",
+     "control Render_Distribution 0",
+     "control Render_Seed 12345",
+     "control Render_Ramp_ms 100",
+     "control Spatial_Group_Count 2",
+     "control Output_Gain_dB -24",
+     "control Amplitude_Morph_ms 0",
+     "control Anchor_Morph_ms 0",
+     "control Drift_Morph_ms 0",
+     "control Partial_Count 16",
+     "control Amplitude_Shape 4",
+     "control Anchor_Shape 0",
+     "control Drift_Shape 0",
+     "control ADSR_12_Lanes_Smoothing_ms 0",
+     "control ADSR_12_Lanes_Loop 0",
+     "control ADSR_12_Lanes_Duration_ms 4000",
+     "control ADSR_Lane_01_Delay_ms 0",
+     "control ADSR_Lane_01_Breakpoints 16",
+     "control ADSR_Lane_02_Delay_ms 0",
+     "control ADSR_Lane_02_Breakpoints 16",
+     "control ADSR_Lane_03_Delay_ms 0",
+     "control ADSR_Lane_03_Breakpoints 16",
+     "control ADSR_Lane_04_Delay_ms 0",
+     "control ADSR_Lane_04_Breakpoints 16",
+     "control ADSR_Lane_05_Delay_ms 0",
+     "control ADSR_Lane_05_Breakpoints 16",
+     "control ADSR_Lane_06_Delay_ms 0",
+     "control ADSR_Lane_06_Breakpoints 16",
+     "control ADSR_Lane_07_Delay_ms 0",
+     "control ADSR_Lane_07_Breakpoints 16",
+     "control ADSR_Lane_08_Delay_ms 0",
+     "control ADSR_Lane_08_Breakpoints 16",
+     "control ADSR_Lane_09_Delay_ms 0",
+     "control ADSR_Lane_09_Breakpoints 16",
+     "control ADSR_Lane_10_Delay_ms 0",
+     "control ADSR_Lane_10_Breakpoints 16",
+     "control ADSR_Lane_11_Delay_ms 0",
+     "control ADSR_Lane_11_Breakpoints 16",
+     "control ADSR_Lane_12_Delay_ms 0",
+     "control ADSR_Lane_12_Breakpoints 16",
+     "control ADSR_12_Lanes_Shape 6",
+     "control ADSR_12_Lanes_Smoothing_ms 200",
+     "control Amplitude_Morph_ms 500",
+     "control Anchor_Morph_ms 500",
+     "control Drift_Morph_ms 500",
+     "control Partial_Count 2",
+     "control Amplitude_Values 1. 0."
+    ]
+   },
+   {
+    "label": "Listen at 110 Hz",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1",
+     "trigger"
+    ]
+   },
+   {
+    "label": "220 Hz",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Source_Base_Hz 220"
+    ]
+   },
+   {
+    "label": "110 Hz",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Source_Base_Hz 110"
+    ]
+   },
+   {
+    "label": "Trigger again",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "trigger"
+    ]
+   },
+   {
+    "label": "Stop, then click another MIDI note to retrigger",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "alloff"
+    ]
+   },
+   {
+    "label": "Play a new middle C",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "note-in 60 100"
+    ]
+   },
+   {
+    "label": "SILENCE ALL FEEDS",
+    "command_box": "m6",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 2,
+  "file": "02_Partials_and_Amplitudes_v26.maxpat",
+  "actions": [
+   {
+    "label": "Prepare lesson \u00b7 click the full recipe",
+    "command_box": "msetup",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop",
+     "fullreset",
+     "control Automixer bypass",
+     "control Auto_Level on 0",
+     "control Anchor_Mirror 0",
+     "control Anchor_Scale 1",
+     "control Micro_On 0",
+     "control Max_Drift 0",
+     "control Partial_Offset_On 0",
+     "control Partial_Distribution 0",
+     "control Retuning_Mode 0",
+     "control Retune_ms 100",
+     "control Source_Base_Hz 110",
+     "control Semitones 0",
+     "control Cents 0",
+     "control Offset_Hz 0",
+     "control Model_Gain 1",
+     "control Minimum_Hz 20",
+     "control Maximum_Hz 12000",
+     "control Cluster_Hz 0",
+     "control Post_Bypass 0",
+     "control Render_Distribution 0",
+     "control Render_Seed 12345",
+     "control Render_Ramp_ms 100",
+     "control Spatial_Group_Count 2",
+     "control Output_Gain_dB -24",
+     "control Amplitude_Morph_ms 0",
+     "control Anchor_Morph_ms 0",
+     "control Drift_Morph_ms 0",
+     "control Partial_Count 16",
+     "control Amplitude_Shape 4",
+     "control Anchor_Shape 0",
+     "control Drift_Shape 0",
+     "control ADSR_12_Lanes_Smoothing_ms 0",
+     "control ADSR_12_Lanes_Loop 0",
+     "control ADSR_12_Lanes_Duration_ms 4000",
+     "control ADSR_Lane_01_Delay_ms 0",
+     "control ADSR_Lane_01_Breakpoints 16",
+     "control ADSR_Lane_02_Delay_ms 0",
+     "control ADSR_Lane_02_Breakpoints 16",
+     "control ADSR_Lane_03_Delay_ms 0",
+     "control ADSR_Lane_03_Breakpoints 16",
+     "control ADSR_Lane_04_Delay_ms 0",
+     "control ADSR_Lane_04_Breakpoints 16",
+     "control ADSR_Lane_05_Delay_ms 0",
+     "control ADSR_Lane_05_Breakpoints 16",
+     "control ADSR_Lane_06_Delay_ms 0",
+     "control ADSR_Lane_06_Breakpoints 16",
+     "control ADSR_Lane_07_Delay_ms 0",
+     "control ADSR_Lane_07_Breakpoints 16",
+     "control ADSR_Lane_08_Delay_ms 0",
+     "control ADSR_Lane_08_Breakpoints 16",
+     "control ADSR_Lane_09_Delay_ms 0",
+     "control ADSR_Lane_09_Breakpoints 16",
+     "control ADSR_Lane_10_Delay_ms 0",
+     "control ADSR_Lane_10_Breakpoints 16",
+     "control ADSR_Lane_11_Delay_ms 0",
+     "control ADSR_Lane_11_Breakpoints 16",
+     "control ADSR_Lane_12_Delay_ms 0",
+     "control ADSR_Lane_12_Breakpoints 16",
+     "control ADSR_12_Lanes_Shape 6",
+     "control ADSR_12_Lanes_Smoothing_ms 200",
+     "control Amplitude_Morph_ms 500",
+     "control Anchor_Morph_ms 500",
+     "control Drift_Morph_ms 500"
+    ]
+   },
+   {
+    "label": "Listen",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1",
+     "trigger"
+    ]
+   },
+   {
+    "label": "Fundamental only",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Amplitude_Values 1. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0."
+    ]
+   },
+   {
+    "label": "Add partial 3",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Partial_Amplitude 3 0.5"
+    ]
+   },
+   {
+    "label": "Add partial 5",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Partial_Amplitude 5 0.25"
+    ]
+   },
+   {
+    "label": "Sloping spectrum",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Amplitude_Shape 4"
+    ]
+   },
+   {
+    "label": "Use the full 160-partial window",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Partial_Count 160"
+    ]
+   },
+   {
+    "label": "SILENCE ALL FEEDS",
+    "command_box": "m6",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 3,
+  "file": "03_Shapes_and_Morphs_v26.maxpat",
+  "actions": [
+   {
+    "label": "Prepare lesson \u00b7 click the full recipe",
+    "command_box": "msetup",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop",
+     "fullreset",
+     "control Automixer bypass",
+     "control Auto_Level on 0",
+     "control Anchor_Mirror 0",
+     "control Anchor_Scale 1",
+     "control Micro_On 0",
+     "control Max_Drift 0",
+     "control Partial_Offset_On 0",
+     "control Partial_Distribution 0",
+     "control Retuning_Mode 0",
+     "control Retune_ms 100",
+     "control Source_Base_Hz 110",
+     "control Semitones 0",
+     "control Cents 0",
+     "control Offset_Hz 0",
+     "control Model_Gain 1",
+     "control Minimum_Hz 20",
+     "control Maximum_Hz 12000",
+     "control Cluster_Hz 0",
+     "control Post_Bypass 0",
+     "control Render_Distribution 0",
+     "control Render_Seed 12345",
+     "control Render_Ramp_ms 100",
+     "control Spatial_Group_Count 2",
+     "control Output_Gain_dB -24",
+     "control Amplitude_Morph_ms 0",
+     "control Anchor_Morph_ms 0",
+     "control Drift_Morph_ms 0",
+     "control Partial_Count 16",
+     "control Amplitude_Shape 4",
+     "control Anchor_Shape 0",
+     "control Drift_Shape 0",
+     "control ADSR_12_Lanes_Smoothing_ms 0",
+     "control ADSR_12_Lanes_Loop 0",
+     "control ADSR_12_Lanes_Duration_ms 4000",
+     "control ADSR_Lane_01_Delay_ms 0",
+     "control ADSR_Lane_01_Breakpoints 16",
+     "control ADSR_Lane_02_Delay_ms 0",
+     "control ADSR_Lane_02_Breakpoints 16",
+     "control ADSR_Lane_03_Delay_ms 0",
+     "control ADSR_Lane_03_Breakpoints 16",
+     "control ADSR_Lane_04_Delay_ms 0",
+     "control ADSR_Lane_04_Breakpoints 16",
+     "control ADSR_Lane_05_Delay_ms 0",
+     "control ADSR_Lane_05_Breakpoints 16",
+     "control ADSR_Lane_06_Delay_ms 0",
+     "control ADSR_Lane_06_Breakpoints 16",
+     "control ADSR_Lane_07_Delay_ms 0",
+     "control ADSR_Lane_07_Breakpoints 16",
+     "control ADSR_Lane_08_Delay_ms 0",
+     "control ADSR_Lane_08_Breakpoints 16",
+     "control ADSR_Lane_09_Delay_ms 0",
+     "control ADSR_Lane_09_Breakpoints 16",
+     "control ADSR_Lane_10_Delay_ms 0",
+     "control ADSR_Lane_10_Breakpoints 16",
+     "control ADSR_Lane_11_Delay_ms 0",
+     "control ADSR_Lane_11_Breakpoints 16",
+     "control ADSR_Lane_12_Delay_ms 0",
+     "control ADSR_Lane_12_Breakpoints 16",
+     "control ADSR_12_Lanes_Shape 6",
+     "control ADSR_12_Lanes_Smoothing_ms 200",
+     "control Amplitude_Morph_ms 500",
+     "control Anchor_Morph_ms 500",
+     "control Drift_Morph_ms 500",
+     "control ADSR_12_Lanes_Shape 1",
+     "control ADSR_12_Lanes_Loop 1"
+    ]
+   },
+   {
+    "label": "Listen / hold",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1",
+     "trigger"
+    ]
+   },
+   {
+    "label": "Slow morph",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Amplitude_Morph_ms 3000"
+    ]
+   },
+   {
+    "label": "Center peak",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Amplitude_Shape 6"
+    ]
+   },
+   {
+    "label": "Random amplitudes",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Random_Amplitude bang"
+    ]
+   },
+   {
+    "label": "Show 4",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Partial_Count 4"
+    ]
+   },
+   {
+    "label": "Show 16",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Partial_Count 16"
+    ]
+   },
+   {
+    "label": "SILENCE ALL FEEDS",
+    "command_box": "m6",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 4,
+  "file": "04_Detune_and_Anchors_v26.maxpat",
+  "actions": [
+   {
+    "label": "Prepare lesson \u00b7 click the full recipe",
+    "command_box": "msetup",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop",
+     "fullreset",
+     "control Automixer bypass",
+     "control Auto_Level on 0",
+     "control Anchor_Mirror 0",
+     "control Anchor_Scale 1",
+     "control Micro_On 0",
+     "control Max_Drift 0",
+     "control Partial_Offset_On 0",
+     "control Partial_Distribution 0",
+     "control Retuning_Mode 0",
+     "control Retune_ms 100",
+     "control Source_Base_Hz 110",
+     "control Semitones 0",
+     "control Cents 0",
+     "control Offset_Hz 0",
+     "control Model_Gain 1",
+     "control Minimum_Hz 20",
+     "control Maximum_Hz 12000",
+     "control Cluster_Hz 0",
+     "control Post_Bypass 0",
+     "control Render_Distribution 0",
+     "control Render_Seed 12345",
+     "control Render_Ramp_ms 100",
+     "control Spatial_Group_Count 2",
+     "control Output_Gain_dB -24",
+     "control Amplitude_Morph_ms 0",
+     "control Anchor_Morph_ms 0",
+     "control Drift_Morph_ms 0",
+     "control Partial_Count 16",
+     "control Amplitude_Shape 4",
+     "control Anchor_Shape 0",
+     "control Drift_Shape 0",
+     "control ADSR_12_Lanes_Smoothing_ms 0",
+     "control ADSR_12_Lanes_Loop 0",
+     "control ADSR_12_Lanes_Duration_ms 4000",
+     "control ADSR_Lane_01_Delay_ms 0",
+     "control ADSR_Lane_01_Breakpoints 16",
+     "control ADSR_Lane_02_Delay_ms 0",
+     "control ADSR_Lane_02_Breakpoints 16",
+     "control ADSR_Lane_03_Delay_ms 0",
+     "control ADSR_Lane_03_Breakpoints 16",
+     "control ADSR_Lane_04_Delay_ms 0",
+     "control ADSR_Lane_04_Breakpoints 16",
+     "control ADSR_Lane_05_Delay_ms 0",
+     "control ADSR_Lane_05_Breakpoints 16",
+     "control ADSR_Lane_06_Delay_ms 0",
+     "control ADSR_Lane_06_Breakpoints 16",
+     "control ADSR_Lane_07_Delay_ms 0",
+     "control ADSR_Lane_07_Breakpoints 16",
+     "control ADSR_Lane_08_Delay_ms 0",
+     "control ADSR_Lane_08_Breakpoints 16",
+     "control ADSR_Lane_09_Delay_ms 0",
+     "control ADSR_Lane_09_Breakpoints 16",
+     "control ADSR_Lane_10_Delay_ms 0",
+     "control ADSR_Lane_10_Breakpoints 16",
+     "control ADSR_Lane_11_Delay_ms 0",
+     "control ADSR_Lane_11_Breakpoints 16",
+     "control ADSR_Lane_12_Delay_ms 0",
+     "control ADSR_Lane_12_Breakpoints 16",
+     "control ADSR_12_Lanes_Shape 6",
+     "control ADSR_12_Lanes_Smoothing_ms 200",
+     "control Amplitude_Morph_ms 500",
+     "control Anchor_Morph_ms 500",
+     "control Drift_Morph_ms 500",
+     "control ADSR_12_Lanes_Shape 1",
+     "control ADSR_12_Lanes_Loop 1",
+     "control Partial_Count 2",
+     "control Amplitude_Values 0. 0.5",
+     "control Anchor_Values 0. 0.5",
+     "control Partial_Drift 2 0.03"
+    ]
+   },
+   {
+    "label": "Listen / hold",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1",
+     "trigger"
+    ]
+   },
+   {
+    "label": "More detune",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Partial_Drift 2 0.1"
+    ]
+   },
+   {
+    "label": "No detune",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Partial_Drift 2 0."
+    ]
+   },
+   {
+    "label": "Mute anchors",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Anchor_Scale 0"
+    ]
+   },
+   {
+    "label": "Restore anchors",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Anchor_Scale 1"
+    ]
+   },
+   {
+    "label": "Mirror on",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Anchor_Mirror 1"
+    ]
+   },
+   {
+    "label": "SILENCE ALL FEEDS",
+    "command_box": "m6",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 5,
+  "file": "05_Micro_Drift_v26.maxpat",
+  "actions": [
+   {
+    "label": "Prepare lesson \u00b7 click the full recipe",
+    "command_box": "msetup",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop",
+     "fullreset",
+     "control Automixer bypass",
+     "control Auto_Level on 0",
+     "control Anchor_Mirror 0",
+     "control Anchor_Scale 1",
+     "control Micro_On 0",
+     "control Max_Drift 0",
+     "control Partial_Offset_On 0",
+     "control Partial_Distribution 0",
+     "control Retuning_Mode 0",
+     "control Retune_ms 100",
+     "control Source_Base_Hz 110",
+     "control Semitones 0",
+     "control Cents 0",
+     "control Offset_Hz 0",
+     "control Model_Gain 1",
+     "control Minimum_Hz 20",
+     "control Maximum_Hz 12000",
+     "control Cluster_Hz 0",
+     "control Post_Bypass 0",
+     "control Render_Distribution 0",
+     "control Render_Seed 12345",
+     "control Render_Ramp_ms 100",
+     "control Spatial_Group_Count 2",
+     "control Output_Gain_dB -24",
+     "control Amplitude_Morph_ms 0",
+     "control Anchor_Morph_ms 0",
+     "control Drift_Morph_ms 0",
+     "control Partial_Count 16",
+     "control Amplitude_Shape 4",
+     "control Anchor_Shape 0",
+     "control Drift_Shape 0",
+     "control ADSR_12_Lanes_Smoothing_ms 0",
+     "control ADSR_12_Lanes_Loop 0",
+     "control ADSR_12_Lanes_Duration_ms 4000",
+     "control ADSR_Lane_01_Delay_ms 0",
+     "control ADSR_Lane_01_Breakpoints 16",
+     "control ADSR_Lane_02_Delay_ms 0",
+     "control ADSR_Lane_02_Breakpoints 16",
+     "control ADSR_Lane_03_Delay_ms 0",
+     "control ADSR_Lane_03_Breakpoints 16",
+     "control ADSR_Lane_04_Delay_ms 0",
+     "control ADSR_Lane_04_Breakpoints 16",
+     "control ADSR_Lane_05_Delay_ms 0",
+     "control ADSR_Lane_05_Breakpoints 16",
+     "control ADSR_Lane_06_Delay_ms 0",
+     "control ADSR_Lane_06_Breakpoints 16",
+     "control ADSR_Lane_07_Delay_ms 0",
+     "control ADSR_Lane_07_Breakpoints 16",
+     "control ADSR_Lane_08_Delay_ms 0",
+     "control ADSR_Lane_08_Breakpoints 16",
+     "control ADSR_Lane_09_Delay_ms 0",
+     "control ADSR_Lane_09_Breakpoints 16",
+     "control ADSR_Lane_10_Delay_ms 0",
+     "control ADSR_Lane_10_Breakpoints 16",
+     "control ADSR_Lane_11_Delay_ms 0",
+     "control ADSR_Lane_11_Breakpoints 16",
+     "control ADSR_Lane_12_Delay_ms 0",
+     "control ADSR_Lane_12_Breakpoints 16",
+     "control ADSR_12_Lanes_Shape 6",
+     "control ADSR_12_Lanes_Smoothing_ms 200",
+     "control Amplitude_Morph_ms 500",
+     "control Anchor_Morph_ms 500",
+     "control Drift_Morph_ms 500",
+     "control ADSR_12_Lanes_Shape 1",
+     "control ADSR_12_Lanes_Loop 1",
+     "control Anchor_Mirror 1",
+     "control Anchor_Scale 0.5",
+     "control Direction_Seed 12345",
+     "control Micro_Depth_Hz 0.3",
+     "control Micro_Segment_ms 1000",
+     "control Micro_Off_Morph_ms 2000"
+    ]
+   },
+   {
+    "label": "Listen / hold",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1",
+     "trigger"
+    ]
+   },
+   {
+    "label": "Drift on",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Max_Drift 0.5",
+     "control Micro_On 1"
+    ]
+   },
+   {
+    "label": "Larger steps",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Micro_Depth_Hz 1"
+    ]
+   },
+   {
+    "label": "Slower steps",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Micro_Segment_ms 3000"
+    ]
+   },
+   {
+    "label": "Drift off",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Micro_On 0"
+    ]
+   },
+   {
+    "label": "SILENCE ALL FEEDS",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 6,
+  "file": "06_Retuning_v26.maxpat",
+  "actions": [
+   {
+    "label": "Prepare lesson \u00b7 click the full recipe",
+    "command_box": "msetup",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop",
+     "fullreset",
+     "control Automixer bypass",
+     "control Auto_Level on 0",
+     "control Anchor_Mirror 0",
+     "control Anchor_Scale 1",
+     "control Micro_On 0",
+     "control Max_Drift 0",
+     "control Partial_Offset_On 0",
+     "control Partial_Distribution 0",
+     "control Retuning_Mode 0",
+     "control Retune_ms 100",
+     "control Source_Base_Hz 110",
+     "control Semitones 0",
+     "control Cents 0",
+     "control Offset_Hz 0",
+     "control Model_Gain 1",
+     "control Minimum_Hz 20",
+     "control Maximum_Hz 12000",
+     "control Cluster_Hz 0",
+     "control Post_Bypass 0",
+     "control Render_Distribution 0",
+     "control Render_Seed 12345",
+     "control Render_Ramp_ms 100",
+     "control Spatial_Group_Count 2",
+     "control Output_Gain_dB -24",
+     "control Amplitude_Morph_ms 0",
+     "control Anchor_Morph_ms 0",
+     "control Drift_Morph_ms 0",
+     "control Partial_Count 16",
+     "control Amplitude_Shape 4",
+     "control Anchor_Shape 0",
+     "control Drift_Shape 0",
+     "control ADSR_12_Lanes_Smoothing_ms 0",
+     "control ADSR_12_Lanes_Loop 0",
+     "control ADSR_12_Lanes_Duration_ms 4000",
+     "control ADSR_Lane_01_Delay_ms 0",
+     "control ADSR_Lane_01_Breakpoints 16",
+     "control ADSR_Lane_02_Delay_ms 0",
+     "control ADSR_Lane_02_Breakpoints 16",
+     "control ADSR_Lane_03_Delay_ms 0",
+     "control ADSR_Lane_03_Breakpoints 16",
+     "control ADSR_Lane_04_Delay_ms 0",
+     "control ADSR_Lane_04_Breakpoints 16",
+     "control ADSR_Lane_05_Delay_ms 0",
+     "control ADSR_Lane_05_Breakpoints 16",
+     "control ADSR_Lane_06_Delay_ms 0",
+     "control ADSR_Lane_06_Breakpoints 16",
+     "control ADSR_Lane_07_Delay_ms 0",
+     "control ADSR_Lane_07_Breakpoints 16",
+     "control ADSR_Lane_08_Delay_ms 0",
+     "control ADSR_Lane_08_Breakpoints 16",
+     "control ADSR_Lane_09_Delay_ms 0",
+     "control ADSR_Lane_09_Breakpoints 16",
+     "control ADSR_Lane_10_Delay_ms 0",
+     "control ADSR_Lane_10_Breakpoints 16",
+     "control ADSR_Lane_11_Delay_ms 0",
+     "control ADSR_Lane_11_Breakpoints 16",
+     "control ADSR_Lane_12_Delay_ms 0",
+     "control ADSR_Lane_12_Breakpoints 16",
+     "control ADSR_12_Lanes_Shape 6",
+     "control ADSR_12_Lanes_Smoothing_ms 200",
+     "control Amplitude_Morph_ms 500",
+     "control Anchor_Morph_ms 500",
+     "control Drift_Morph_ms 500",
+     "control ADSR_12_Lanes_Shape 1",
+     "control ADSR_12_Lanes_Loop 1",
+     "control Retune_ms 2000"
+    ]
+   },
+   {
+    "label": "Listen / hold",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1",
+     "trigger"
+    ]
+   },
+   {
+    "label": "Preserve ratios",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Retuning_Mode 1"
+    ]
+   },
+   {
+    "label": "Target 165 Hz",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Target_Base_Hz 165"
+    ]
+   },
+   {
+    "label": "Return 110 Hz",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Target_Base_Hz 110"
+    ]
+   },
+   {
+    "label": "Fixed Hz shift",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Retuning_Mode 2",
+     "control Target_Base_Hz 165"
+    ]
+   },
+   {
+    "label": "Fast glide",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Retune_ms 100"
+    ]
+   },
+   {
+    "label": "SILENCE ALL FEEDS",
+    "command_box": "m6",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 7,
+  "file": "07_Sequences_and_Offset_v26.maxpat",
+  "actions": [
+   {
+    "label": "Prepare lesson \u00b7 click the full recipe",
+    "command_box": "msetup",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop",
+     "fullreset",
+     "control Automixer bypass",
+     "control Auto_Level on 0",
+     "control Anchor_Mirror 0",
+     "control Anchor_Scale 1",
+     "control Micro_On 0",
+     "control Max_Drift 0",
+     "control Partial_Offset_On 0",
+     "control Partial_Distribution 0",
+     "control Retuning_Mode 0",
+     "control Retune_ms 100",
+     "control Source_Base_Hz 110",
+     "control Semitones 0",
+     "control Cents 0",
+     "control Offset_Hz 0",
+     "control Model_Gain 1",
+     "control Minimum_Hz 20",
+     "control Maximum_Hz 12000",
+     "control Cluster_Hz 0",
+     "control Post_Bypass 0",
+     "control Render_Distribution 0",
+     "control Render_Seed 12345",
+     "control Render_Ramp_ms 100",
+     "control Spatial_Group_Count 2",
+     "control Output_Gain_dB -24",
+     "control Amplitude_Morph_ms 0",
+     "control Anchor_Morph_ms 0",
+     "control Drift_Morph_ms 0",
+     "control Partial_Count 16",
+     "control Amplitude_Shape 4",
+     "control Anchor_Shape 0",
+     "control Drift_Shape 0",
+     "control ADSR_12_Lanes_Smoothing_ms 0",
+     "control ADSR_12_Lanes_Loop 0",
+     "control ADSR_12_Lanes_Duration_ms 4000",
+     "control ADSR_Lane_01_Delay_ms 0",
+     "control ADSR_Lane_01_Breakpoints 16",
+     "control ADSR_Lane_02_Delay_ms 0",
+     "control ADSR_Lane_02_Breakpoints 16",
+     "control ADSR_Lane_03_Delay_ms 0",
+     "control ADSR_Lane_03_Breakpoints 16",
+     "control ADSR_Lane_04_Delay_ms 0",
+     "control ADSR_Lane_04_Breakpoints 16",
+     "control ADSR_Lane_05_Delay_ms 0",
+     "control ADSR_Lane_05_Breakpoints 16",
+     "control ADSR_Lane_06_Delay_ms 0",
+     "control ADSR_Lane_06_Breakpoints 16",
+     "control ADSR_Lane_07_Delay_ms 0",
+     "control ADSR_Lane_07_Breakpoints 16",
+     "control ADSR_Lane_08_Delay_ms 0",
+     "control ADSR_Lane_08_Breakpoints 16",
+     "control ADSR_Lane_09_Delay_ms 0",
+     "control ADSR_Lane_09_Breakpoints 16",
+     "control ADSR_Lane_10_Delay_ms 0",
+     "control ADSR_Lane_10_Breakpoints 16",
+     "control ADSR_Lane_11_Delay_ms 0",
+     "control ADSR_Lane_11_Breakpoints 16",
+     "control ADSR_Lane_12_Delay_ms 0",
+     "control ADSR_Lane_12_Breakpoints 16",
+     "control ADSR_12_Lanes_Shape 6",
+     "control ADSR_12_Lanes_Smoothing_ms 200",
+     "control Amplitude_Morph_ms 500",
+     "control Anchor_Morph_ms 500",
+     "control Drift_Morph_ms 500",
+     "control ADSR_12_Lanes_Shape 1",
+     "control ADSR_12_Lanes_Loop 1"
+    ]
+   },
+   {
+    "label": "Listen / hold",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1",
+     "trigger"
+    ]
+   },
+   {
+    "label": "Even sequence",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Partial_Distribution 1"
+    ]
+   },
+   {
+    "label": "Odd sequence",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Partial_Distribution 2"
+    ]
+   },
+   {
+    "label": "Prime sequence",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Partial_Distribution 3"
+    ]
+   },
+   {
+    "label": "Start at position 5",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Partial_Offset_On 1",
+     "control Partial_Offset_Number 5"
+    ]
+   },
+   {
+    "label": "Normal / no offset",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Partial_Distribution 0",
+     "control Partial_Offset_On 0"
+    ]
+   },
+   {
+    "label": "First Partial is visible in both modes",
+    "command_box": "m6",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Partial_Offset_On 1",
+     "control Partial_Offset_Number 9"
+    ]
+   },
+   {
+    "label": "SILENCE ALL FEEDS",
+    "command_box": "m7",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 8,
+  "file": "08_Global_ADSRs_v26.maxpat",
+  "actions": [
+   {
+    "label": "Prepare lesson \u00b7 click the full recipe",
+    "command_box": "msetup",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop",
+     "fullreset",
+     "control Automixer bypass",
+     "control Auto_Level on 0",
+     "control Anchor_Mirror 0",
+     "control Anchor_Scale 1",
+     "control Micro_On 0",
+     "control Max_Drift 0",
+     "control Partial_Offset_On 0",
+     "control Partial_Distribution 0",
+     "control Retuning_Mode 0",
+     "control Retune_ms 100",
+     "control Source_Base_Hz 110",
+     "control Semitones 0",
+     "control Cents 0",
+     "control Offset_Hz 0",
+     "control Model_Gain 1",
+     "control Minimum_Hz 20",
+     "control Maximum_Hz 12000",
+     "control Cluster_Hz 0",
+     "control Post_Bypass 0",
+     "control Render_Distribution 0",
+     "control Render_Seed 12345",
+     "control Render_Ramp_ms 100",
+     "control Spatial_Group_Count 2",
+     "control Output_Gain_dB -24",
+     "control Amplitude_Morph_ms 0",
+     "control Anchor_Morph_ms 0",
+     "control Drift_Morph_ms 0",
+     "control Partial_Count 16",
+     "control Amplitude_Shape 4",
+     "control Anchor_Shape 0",
+     "control Drift_Shape 0",
+     "control ADSR_12_Lanes_Smoothing_ms 0",
+     "control ADSR_12_Lanes_Loop 0",
+     "control ADSR_12_Lanes_Duration_ms 4000",
+     "control ADSR_Lane_01_Delay_ms 0",
+     "control ADSR_Lane_01_Breakpoints 16",
+     "control ADSR_Lane_02_Delay_ms 0",
+     "control ADSR_Lane_02_Breakpoints 16",
+     "control ADSR_Lane_03_Delay_ms 0",
+     "control ADSR_Lane_03_Breakpoints 16",
+     "control ADSR_Lane_04_Delay_ms 0",
+     "control ADSR_Lane_04_Breakpoints 16",
+     "control ADSR_Lane_05_Delay_ms 0",
+     "control ADSR_Lane_05_Breakpoints 16",
+     "control ADSR_Lane_06_Delay_ms 0",
+     "control ADSR_Lane_06_Breakpoints 16",
+     "control ADSR_Lane_07_Delay_ms 0",
+     "control ADSR_Lane_07_Breakpoints 16",
+     "control ADSR_Lane_08_Delay_ms 0",
+     "control ADSR_Lane_08_Breakpoints 16",
+     "control ADSR_Lane_09_Delay_ms 0",
+     "control ADSR_Lane_09_Breakpoints 16",
+     "control ADSR_Lane_10_Delay_ms 0",
+     "control ADSR_Lane_10_Breakpoints 16",
+     "control ADSR_Lane_11_Delay_ms 0",
+     "control ADSR_Lane_11_Breakpoints 16",
+     "control ADSR_Lane_12_Delay_ms 0",
+     "control ADSR_Lane_12_Breakpoints 16",
+     "control ADSR_12_Lanes_Shape 6",
+     "control ADSR_12_Lanes_Smoothing_ms 200",
+     "control Amplitude_Morph_ms 500",
+     "control Anchor_Morph_ms 500",
+     "control Drift_Morph_ms 500"
+    ]
+   },
+   {
+    "label": "Listen",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1",
+     "trigger"
+    ]
+   },
+   {
+    "label": "Short note",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control ADSR_12_Lanes_Duration_ms 500"
+    ]
+   },
+   {
+    "label": "Long note",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control ADSR_12_Lanes_Duration_ms 6000"
+    ]
+   },
+   {
+    "label": "Falling shape",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control ADSR_12_Lanes_Shape 4"
+    ]
+   },
+   {
+    "label": "Triangle shape",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control ADSR_12_Lanes_Shape 6"
+    ]
+   },
+   {
+    "label": "Loop on",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control ADSR_12_Lanes_Loop 1"
+    ]
+   },
+   {
+    "label": "Full shape, loops, start after smoothing",
+    "command_box": "m6",
+    "send": "send ADSR_Full_On_Start_v26",
+    "commands": [
+     "bang"
+    ]
+   },
+   {
+    "label": "Hold envelopes for the next note",
+    "command_box": "m7",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "alloff"
+    ]
+   },
+   {
+    "label": "SILENCE ALL FEEDS",
+    "command_box": "m8",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 9,
+  "file": "09_Individual_ADSRs_v26.maxpat",
+  "actions": [
+   {
+    "label": "Prepare lesson \u00b7 click the full recipe",
+    "command_box": "msetup",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop",
+     "fullreset",
+     "control Automixer bypass",
+     "control Auto_Level on 0",
+     "control Anchor_Mirror 0",
+     "control Anchor_Scale 1",
+     "control Micro_On 0",
+     "control Max_Drift 0",
+     "control Partial_Offset_On 0",
+     "control Partial_Distribution 0",
+     "control Retuning_Mode 0",
+     "control Retune_ms 100",
+     "control Source_Base_Hz 110",
+     "control Semitones 0",
+     "control Cents 0",
+     "control Offset_Hz 0",
+     "control Model_Gain 1",
+     "control Minimum_Hz 20",
+     "control Maximum_Hz 12000",
+     "control Cluster_Hz 0",
+     "control Post_Bypass 0",
+     "control Render_Distribution 0",
+     "control Render_Seed 12345",
+     "control Render_Ramp_ms 100",
+     "control Spatial_Group_Count 2",
+     "control Output_Gain_dB -24",
+     "control Amplitude_Morph_ms 0",
+     "control Anchor_Morph_ms 0",
+     "control Drift_Morph_ms 0",
+     "control Partial_Count 16",
+     "control Amplitude_Shape 4",
+     "control Anchor_Shape 0",
+     "control Drift_Shape 0",
+     "control ADSR_12_Lanes_Smoothing_ms 0",
+     "control ADSR_12_Lanes_Loop 0",
+     "control ADSR_12_Lanes_Duration_ms 4000",
+     "control ADSR_Lane_01_Delay_ms 0",
+     "control ADSR_Lane_01_Breakpoints 16",
+     "control ADSR_Lane_02_Delay_ms 0",
+     "control ADSR_Lane_02_Breakpoints 16",
+     "control ADSR_Lane_03_Delay_ms 0",
+     "control ADSR_Lane_03_Breakpoints 16",
+     "control ADSR_Lane_04_Delay_ms 0",
+     "control ADSR_Lane_04_Breakpoints 16",
+     "control ADSR_Lane_05_Delay_ms 0",
+     "control ADSR_Lane_05_Breakpoints 16",
+     "control ADSR_Lane_06_Delay_ms 0",
+     "control ADSR_Lane_06_Breakpoints 16",
+     "control ADSR_Lane_07_Delay_ms 0",
+     "control ADSR_Lane_07_Breakpoints 16",
+     "control ADSR_Lane_08_Delay_ms 0",
+     "control ADSR_Lane_08_Breakpoints 16",
+     "control ADSR_Lane_09_Delay_ms 0",
+     "control ADSR_Lane_09_Breakpoints 16",
+     "control ADSR_Lane_10_Delay_ms 0",
+     "control ADSR_Lane_10_Breakpoints 16",
+     "control ADSR_Lane_11_Delay_ms 0",
+     "control ADSR_Lane_11_Breakpoints 16",
+     "control ADSR_Lane_12_Delay_ms 0",
+     "control ADSR_Lane_12_Breakpoints 16",
+     "control ADSR_12_Lanes_Shape 6",
+     "control ADSR_12_Lanes_Smoothing_ms 200",
+     "control Amplitude_Morph_ms 500",
+     "control Anchor_Morph_ms 500",
+     "control Drift_Morph_ms 500",
+     "control Partial_Count 2",
+     "control Amplitude_Values 0.7 0.5",
+     "control ADSR_Lane_01_Duration_ms 1800",
+     "control ADSR_Lane_02_Duration_ms 2800",
+     "control ADSR_Lane_02_Delay_ms 1000"
+    ]
+   },
+   {
+    "label": "Listen",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1",
+     "trigger"
+    ]
+   },
+   {
+    "label": "Lane 1 only",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1",
+     "control ADSR_Lane_01_Trigger bang"
+    ]
+   },
+   {
+    "label": "Lane 2 only",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1",
+     "control ADSR_Lane_02_Trigger bang"
+    ]
+   },
+   {
+    "label": "Four-point shape",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control ADSR_Lane_01_Points 0. 1. 0.4 0."
+    ]
+   },
+   {
+    "label": "Loop lane 2",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control ADSR_Lane_02_Loop 1",
+     "control ADSR_Lane_02_Trigger bang"
+    ]
+   },
+   {
+    "label": "Cancel lane 2",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control ADSR_Lane_02_Stop bang"
+    ]
+   },
+   {
+    "label": "Return lane 01 to 14 points",
+    "command_box": "m6",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control ADSR_Lane_01_Breakpoints 14"
+    ]
+   },
+   {
+    "label": "Expand lane 01 to 48 points",
+    "command_box": "m7",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control ADSR_Lane_01_Breakpoints 48"
+    ]
+   },
+   {
+    "label": "SILENCE ALL FEEDS",
+    "command_box": "m8",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 10,
+  "file": "10_Lane_Distribution_v26.maxpat",
+  "actions": [
+   {
+    "label": "Prepare lesson \u00b7 click the full recipe",
+    "command_box": "msetup",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop",
+     "fullreset",
+     "control Automixer bypass",
+     "control Auto_Level on 0",
+     "control Anchor_Mirror 0",
+     "control Anchor_Scale 1",
+     "control Micro_On 0",
+     "control Max_Drift 0",
+     "control Partial_Offset_On 0",
+     "control Partial_Distribution 0",
+     "control Retuning_Mode 0",
+     "control Retune_ms 100",
+     "control Source_Base_Hz 110",
+     "control Semitones 0",
+     "control Cents 0",
+     "control Offset_Hz 0",
+     "control Model_Gain 1",
+     "control Minimum_Hz 20",
+     "control Maximum_Hz 12000",
+     "control Cluster_Hz 0",
+     "control Post_Bypass 0",
+     "control Render_Distribution 0",
+     "control Render_Seed 12345",
+     "control Render_Ramp_ms 100",
+     "control Spatial_Group_Count 2",
+     "control Output_Gain_dB -24",
+     "control Amplitude_Morph_ms 0",
+     "control Anchor_Morph_ms 0",
+     "control Drift_Morph_ms 0",
+     "control Partial_Count 16",
+     "control Amplitude_Shape 4",
+     "control Anchor_Shape 0",
+     "control Drift_Shape 0",
+     "control ADSR_12_Lanes_Smoothing_ms 0",
+     "control ADSR_12_Lanes_Loop 0",
+     "control ADSR_12_Lanes_Duration_ms 4000",
+     "control ADSR_Lane_01_Delay_ms 0",
+     "control ADSR_Lane_01_Breakpoints 16",
+     "control ADSR_Lane_02_Delay_ms 0",
+     "control ADSR_Lane_02_Breakpoints 16",
+     "control ADSR_Lane_03_Delay_ms 0",
+     "control ADSR_Lane_03_Breakpoints 16",
+     "control ADSR_Lane_04_Delay_ms 0",
+     "control ADSR_Lane_04_Breakpoints 16",
+     "control ADSR_Lane_05_Delay_ms 0",
+     "control ADSR_Lane_05_Breakpoints 16",
+     "control ADSR_Lane_06_Delay_ms 0",
+     "control ADSR_Lane_06_Breakpoints 16",
+     "control ADSR_Lane_07_Delay_ms 0",
+     "control ADSR_Lane_07_Breakpoints 16",
+     "control ADSR_Lane_08_Delay_ms 0",
+     "control ADSR_Lane_08_Breakpoints 16",
+     "control ADSR_Lane_09_Delay_ms 0",
+     "control ADSR_Lane_09_Breakpoints 16",
+     "control ADSR_Lane_10_Delay_ms 0",
+     "control ADSR_Lane_10_Breakpoints 16",
+     "control ADSR_Lane_11_Delay_ms 0",
+     "control ADSR_Lane_11_Breakpoints 16",
+     "control ADSR_Lane_12_Delay_ms 0",
+     "control ADSR_Lane_12_Breakpoints 16",
+     "control ADSR_12_Lanes_Shape 6",
+     "control ADSR_12_Lanes_Smoothing_ms 200",
+     "control Amplitude_Morph_ms 500",
+     "control Anchor_Morph_ms 500",
+     "control Drift_Morph_ms 500",
+     "control ADSR_12_Lanes_Shape 1",
+     "control ADSR_12_Lanes_Loop 1",
+     "control Partial_Count 32",
+     "control Amplitude_Shape 4"
+    ]
+   },
+   {
+    "label": "Listen / hold",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1",
+     "trigger"
+    ]
+   },
+   {
+    "label": "Interleaved",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Render_Distribution 0"
+    ]
+   },
+   {
+    "label": "Spectral bands",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Render_Distribution 1"
+    ]
+   },
+   {
+    "label": "Seeded random",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Render_Seed 12345",
+     "control Render_Distribution 2"
+    ]
+   },
+   {
+    "label": "Octave families",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Render_Distribution 3"
+    ]
+   },
+   {
+    "label": "Fifth bands",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Render_Distribution 4"
+    ]
+   },
+   {
+    "label": "SILENCE ALL FEEDS",
+    "command_box": "m6",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 11,
+  "file": "11_Remove_and_Families_v26.maxpat",
+  "actions": [
+   {
+    "label": "Prepare lesson \u00b7 click the full recipe",
+    "command_box": "msetup",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop",
+     "fullreset",
+     "control Automixer bypass",
+     "control Auto_Level on 0",
+     "control Anchor_Mirror 0",
+     "control Anchor_Scale 1",
+     "control Micro_On 0",
+     "control Max_Drift 0",
+     "control Partial_Offset_On 0",
+     "control Partial_Distribution 0",
+     "control Retuning_Mode 0",
+     "control Retune_ms 100",
+     "control Source_Base_Hz 110",
+     "control Semitones 0",
+     "control Cents 0",
+     "control Offset_Hz 0",
+     "control Model_Gain 1",
+     "control Minimum_Hz 20",
+     "control Maximum_Hz 12000",
+     "control Cluster_Hz 0",
+     "control Post_Bypass 0",
+     "control Render_Distribution 0",
+     "control Render_Seed 12345",
+     "control Render_Ramp_ms 100",
+     "control Spatial_Group_Count 2",
+     "control Output_Gain_dB -24",
+     "control Amplitude_Morph_ms 0",
+     "control Anchor_Morph_ms 0",
+     "control Drift_Morph_ms 0",
+     "control Partial_Count 16",
+     "control Amplitude_Shape 4",
+     "control Anchor_Shape 0",
+     "control Drift_Shape 0",
+     "control ADSR_12_Lanes_Smoothing_ms 0",
+     "control ADSR_12_Lanes_Loop 0",
+     "control ADSR_12_Lanes_Duration_ms 4000",
+     "control ADSR_Lane_01_Delay_ms 0",
+     "control ADSR_Lane_01_Breakpoints 16",
+     "control ADSR_Lane_02_Delay_ms 0",
+     "control ADSR_Lane_02_Breakpoints 16",
+     "control ADSR_Lane_03_Delay_ms 0",
+     "control ADSR_Lane_03_Breakpoints 16",
+     "control ADSR_Lane_04_Delay_ms 0",
+     "control ADSR_Lane_04_Breakpoints 16",
+     "control ADSR_Lane_05_Delay_ms 0",
+     "control ADSR_Lane_05_Breakpoints 16",
+     "control ADSR_Lane_06_Delay_ms 0",
+     "control ADSR_Lane_06_Breakpoints 16",
+     "control ADSR_Lane_07_Delay_ms 0",
+     "control ADSR_Lane_07_Breakpoints 16",
+     "control ADSR_Lane_08_Delay_ms 0",
+     "control ADSR_Lane_08_Breakpoints 16",
+     "control ADSR_Lane_09_Delay_ms 0",
+     "control ADSR_Lane_09_Breakpoints 16",
+     "control ADSR_Lane_10_Delay_ms 0",
+     "control ADSR_Lane_10_Breakpoints 16",
+     "control ADSR_Lane_11_Delay_ms 0",
+     "control ADSR_Lane_11_Breakpoints 16",
+     "control ADSR_Lane_12_Delay_ms 0",
+     "control ADSR_Lane_12_Breakpoints 16",
+     "control ADSR_12_Lanes_Shape 6",
+     "control ADSR_12_Lanes_Smoothing_ms 200",
+     "control Amplitude_Morph_ms 500",
+     "control Anchor_Morph_ms 500",
+     "control Drift_Morph_ms 500",
+     "control ADSR_12_Lanes_Shape 1",
+     "control ADSR_12_Lanes_Loop 1",
+     "control Partial_Count 32",
+     "control Amplitude_Shape 4",
+     "control Removal_Count 8",
+     "control Removal_Shape 1"
+    ]
+   },
+   {
+    "label": "Listen / hold",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1",
+     "trigger"
+    ]
+   },
+   {
+    "label": "Remove eight",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Remove_Partials bang"
+    ]
+   },
+   {
+    "label": "Restore eight",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Add_Partials bang"
+    ]
+   },
+   {
+    "label": "Clear spectrum",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "fullreset"
+    ]
+   },
+   {
+    "label": "Family 3 on",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Octave_Family 3 1"
+    ]
+   },
+   {
+    "label": "Family 5 on",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Octave_Family 5 1"
+    ]
+   },
+   {
+    "label": "SILENCE ALL FEEDS",
+    "command_box": "m6",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 12,
+  "file": "12_Organ_Stops_v26.maxpat",
+  "actions": [
+   {
+    "label": "Prepare lesson \u00b7 click the full recipe",
+    "command_box": "msetup",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop",
+     "fullreset",
+     "control Automixer bypass",
+     "control Auto_Level on 0",
+     "control Anchor_Mirror 0",
+     "control Anchor_Scale 1",
+     "control Micro_On 0",
+     "control Max_Drift 0",
+     "control Partial_Offset_On 0",
+     "control Partial_Distribution 0",
+     "control Retuning_Mode 0",
+     "control Retune_ms 100",
+     "control Source_Base_Hz 110",
+     "control Semitones 0",
+     "control Cents 0",
+     "control Offset_Hz 0",
+     "control Model_Gain 1",
+     "control Minimum_Hz 20",
+     "control Maximum_Hz 12000",
+     "control Cluster_Hz 0",
+     "control Post_Bypass 0",
+     "control Render_Distribution 0",
+     "control Render_Seed 12345",
+     "control Render_Ramp_ms 100",
+     "control Spatial_Group_Count 2",
+     "control Output_Gain_dB -24",
+     "control Amplitude_Morph_ms 0",
+     "control Anchor_Morph_ms 0",
+     "control Drift_Morph_ms 0",
+     "control Partial_Count 16",
+     "control Amplitude_Shape 4",
+     "control Anchor_Shape 0",
+     "control Drift_Shape 0",
+     "control ADSR_12_Lanes_Smoothing_ms 0",
+     "control ADSR_12_Lanes_Loop 0",
+     "control ADSR_12_Lanes_Duration_ms 4000",
+     "control ADSR_Lane_01_Delay_ms 0",
+     "control ADSR_Lane_01_Breakpoints 16",
+     "control ADSR_Lane_02_Delay_ms 0",
+     "control ADSR_Lane_02_Breakpoints 16",
+     "control ADSR_Lane_03_Delay_ms 0",
+     "control ADSR_Lane_03_Breakpoints 16",
+     "control ADSR_Lane_04_Delay_ms 0",
+     "control ADSR_Lane_04_Breakpoints 16",
+     "control ADSR_Lane_05_Delay_ms 0",
+     "control ADSR_Lane_05_Breakpoints 16",
+     "control ADSR_Lane_06_Delay_ms 0",
+     "control ADSR_Lane_06_Breakpoints 16",
+     "control ADSR_Lane_07_Delay_ms 0",
+     "control ADSR_Lane_07_Breakpoints 16",
+     "control ADSR_Lane_08_Delay_ms 0",
+     "control ADSR_Lane_08_Breakpoints 16",
+     "control ADSR_Lane_09_Delay_ms 0",
+     "control ADSR_Lane_09_Breakpoints 16",
+     "control ADSR_Lane_10_Delay_ms 0",
+     "control ADSR_Lane_10_Breakpoints 16",
+     "control ADSR_Lane_11_Delay_ms 0",
+     "control ADSR_Lane_11_Breakpoints 16",
+     "control ADSR_Lane_12_Delay_ms 0",
+     "control ADSR_Lane_12_Breakpoints 16",
+     "control ADSR_12_Lanes_Shape 6",
+     "control ADSR_12_Lanes_Smoothing_ms 200",
+     "control Amplitude_Morph_ms 500",
+     "control Anchor_Morph_ms 500",
+     "control Drift_Morph_ms 500",
+     "control ADSR_12_Lanes_Shape 1",
+     "control ADSR_12_Lanes_Loop 1",
+     "control Partial_Count 64",
+     "control Stop_Tail 24"
+    ]
+   },
+   {
+    "label": "Open Flute",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Registration 6"
+    ]
+   },
+   {
+    "label": "Stopped Flute",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Registration 7"
+    ]
+   },
+   {
+    "label": "Principal Chorus",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Registration 0"
+    ]
+   },
+   {
+    "label": "Celeste pair",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Stop_Beat_Hz 0.3",
+     "control Registration 4"
+    ]
+   },
+   {
+    "label": "Listen / hold",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1",
+     "trigger"
+    ]
+   },
+   {
+    "label": "Longer tail",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Stop_Tail 48",
+     "control Stops_Apply bang"
+    ]
+   },
+   {
+    "label": "SILENCE ALL FEEDS",
+    "command_box": "m6",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 13,
+  "file": "13_Automixer_v26.maxpat",
+  "actions": [
+   {
+    "label": "Prepare lesson \u00b7 click the full recipe",
+    "command_box": "msetup",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop",
+     "fullreset",
+     "control Automixer bypass",
+     "control Auto_Level on 0",
+     "control Anchor_Mirror 0",
+     "control Anchor_Scale 1",
+     "control Micro_On 0",
+     "control Max_Drift 0",
+     "control Partial_Offset_On 0",
+     "control Partial_Distribution 0",
+     "control Retuning_Mode 0",
+     "control Retune_ms 100",
+     "control Source_Base_Hz 110",
+     "control Semitones 0",
+     "control Cents 0",
+     "control Offset_Hz 0",
+     "control Model_Gain 1",
+     "control Minimum_Hz 20",
+     "control Maximum_Hz 12000",
+     "control Cluster_Hz 0",
+     "control Post_Bypass 0",
+     "control Render_Distribution 0",
+     "control Render_Seed 12345",
+     "control Render_Ramp_ms 100",
+     "control Spatial_Group_Count 2",
+     "control Output_Gain_dB -24",
+     "control Amplitude_Morph_ms 0",
+     "control Anchor_Morph_ms 0",
+     "control Drift_Morph_ms 0",
+     "control Partial_Count 16",
+     "control Amplitude_Shape 4",
+     "control Anchor_Shape 0",
+     "control Drift_Shape 0",
+     "control ADSR_12_Lanes_Smoothing_ms 0",
+     "control ADSR_12_Lanes_Loop 0",
+     "control ADSR_12_Lanes_Duration_ms 4000",
+     "control ADSR_Lane_01_Delay_ms 0",
+     "control ADSR_Lane_01_Breakpoints 16",
+     "control ADSR_Lane_02_Delay_ms 0",
+     "control ADSR_Lane_02_Breakpoints 16",
+     "control ADSR_Lane_03_Delay_ms 0",
+     "control ADSR_Lane_03_Breakpoints 16",
+     "control ADSR_Lane_04_Delay_ms 0",
+     "control ADSR_Lane_04_Breakpoints 16",
+     "control ADSR_Lane_05_Delay_ms 0",
+     "control ADSR_Lane_05_Breakpoints 16",
+     "control ADSR_Lane_06_Delay_ms 0",
+     "control ADSR_Lane_06_Breakpoints 16",
+     "control ADSR_Lane_07_Delay_ms 0",
+     "control ADSR_Lane_07_Breakpoints 16",
+     "control ADSR_Lane_08_Delay_ms 0",
+     "control ADSR_Lane_08_Breakpoints 16",
+     "control ADSR_Lane_09_Delay_ms 0",
+     "control ADSR_Lane_09_Breakpoints 16",
+     "control ADSR_Lane_10_Delay_ms 0",
+     "control ADSR_Lane_10_Breakpoints 16",
+     "control ADSR_Lane_11_Delay_ms 0",
+     "control ADSR_Lane_11_Breakpoints 16",
+     "control ADSR_Lane_12_Delay_ms 0",
+     "control ADSR_Lane_12_Breakpoints 16",
+     "control ADSR_12_Lanes_Shape 6",
+     "control ADSR_12_Lanes_Smoothing_ms 200",
+     "control Amplitude_Morph_ms 500",
+     "control Anchor_Morph_ms 500",
+     "control Drift_Morph_ms 500",
+     "control ADSR_12_Lanes_Shape 1",
+     "control ADSR_12_Lanes_Loop 1",
+     "control Automixer range 2000 6000",
+     "control Automixer waittime 1000",
+     "control Automixer fixedpeak 0",
+     "control Automixer grain 20"
+    ]
+   },
+   {
+    "label": "Listen / bypass",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Automixer bypass",
+     "gain 0.1",
+     "trigger"
+    ]
+   },
+   {
+    "label": "Auto mix",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Automixer start"
+    ]
+   },
+   {
+    "label": "Full peaks",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Automixer fixedpeak 1"
+    ]
+   },
+   {
+    "label": "Continuous cycles",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Automixer waittime 0"
+    ]
+   },
+   {
+    "label": "Stop / mute",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Automixer stop"
+    ]
+   },
+   {
+    "label": "Bypass",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Automixer bypass"
+    ]
+   },
+   {
+    "label": "SILENCE ALL FEEDS",
+    "command_box": "m6",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 14,
+  "file": "14_Gain_and_Limits_v26.maxpat",
+  "actions": [
+   {
+    "label": "Prepare lesson \u00b7 click the full recipe",
+    "command_box": "msetup",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop",
+     "fullreset",
+     "control Automixer bypass",
+     "control Auto_Level on 0",
+     "control Anchor_Mirror 0",
+     "control Anchor_Scale 1",
+     "control Micro_On 0",
+     "control Max_Drift 0",
+     "control Partial_Offset_On 0",
+     "control Partial_Distribution 0",
+     "control Retuning_Mode 0",
+     "control Retune_ms 100",
+     "control Source_Base_Hz 110",
+     "control Semitones 0",
+     "control Cents 0",
+     "control Offset_Hz 0",
+     "control Model_Gain 1",
+     "control Minimum_Hz 20",
+     "control Maximum_Hz 12000",
+     "control Cluster_Hz 0",
+     "control Post_Bypass 0",
+     "control Render_Distribution 0",
+     "control Render_Seed 12345",
+     "control Render_Ramp_ms 100",
+     "control Spatial_Group_Count 2",
+     "control Output_Gain_dB -24",
+     "control Amplitude_Morph_ms 0",
+     "control Anchor_Morph_ms 0",
+     "control Drift_Morph_ms 0",
+     "control Partial_Count 16",
+     "control Amplitude_Shape 4",
+     "control Anchor_Shape 0",
+     "control Drift_Shape 0",
+     "control ADSR_12_Lanes_Smoothing_ms 0",
+     "control ADSR_12_Lanes_Loop 0",
+     "control ADSR_12_Lanes_Duration_ms 4000",
+     "control ADSR_Lane_01_Delay_ms 0",
+     "control ADSR_Lane_01_Breakpoints 16",
+     "control ADSR_Lane_02_Delay_ms 0",
+     "control ADSR_Lane_02_Breakpoints 16",
+     "control ADSR_Lane_03_Delay_ms 0",
+     "control ADSR_Lane_03_Breakpoints 16",
+     "control ADSR_Lane_04_Delay_ms 0",
+     "control ADSR_Lane_04_Breakpoints 16",
+     "control ADSR_Lane_05_Delay_ms 0",
+     "control ADSR_Lane_05_Breakpoints 16",
+     "control ADSR_Lane_06_Delay_ms 0",
+     "control ADSR_Lane_06_Breakpoints 16",
+     "control ADSR_Lane_07_Delay_ms 0",
+     "control ADSR_Lane_07_Breakpoints 16",
+     "control ADSR_Lane_08_Delay_ms 0",
+     "control ADSR_Lane_08_Breakpoints 16",
+     "control ADSR_Lane_09_Delay_ms 0",
+     "control ADSR_Lane_09_Breakpoints 16",
+     "control ADSR_Lane_10_Delay_ms 0",
+     "control ADSR_Lane_10_Breakpoints 16",
+     "control ADSR_Lane_11_Delay_ms 0",
+     "control ADSR_Lane_11_Breakpoints 16",
+     "control ADSR_Lane_12_Delay_ms 0",
+     "control ADSR_Lane_12_Breakpoints 16",
+     "control ADSR_12_Lanes_Shape 6",
+     "control ADSR_12_Lanes_Smoothing_ms 200",
+     "control Amplitude_Morph_ms 500",
+     "control Anchor_Morph_ms 500",
+     "control Drift_Morph_ms 500",
+     "control ADSR_12_Lanes_Shape 1",
+     "control ADSR_12_Lanes_Loop 1"
+    ]
+   },
+   {
+    "label": "Listen / hold",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1",
+     "trigger"
+    ]
+   },
+   {
+    "label": "Half global gain",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.05"
+    ]
+   },
+   {
+    "label": "Restore global gain",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1"
+    ]
+   },
+   {
+    "label": "Limit to 800 Hz",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Maximum_Hz 800"
+    ]
+   },
+   {
+    "label": "Restore 12000 Hz",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Maximum_Hz 12000"
+    ]
+   },
+   {
+    "label": "Capture / compensate",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Auto_Level capture",
+     "control Auto_Level on 1"
+    ]
+   },
+   {
+    "label": "Follow model power",
+    "command_box": "m6",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Auto_Level on 1"
+    ]
+   },
+   {
+    "label": "Return compensation to unity",
+    "command_box": "m7",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Auto_Level on 0"
+    ]
+   },
+   {
+    "label": "Set the preamp before master output",
+    "command_box": "m8",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1"
+    ]
+   },
+   {
+    "label": "SILENCE ALL FEEDS",
+    "command_box": "m9",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 15,
+  "file": "15_Messages_and_Cues_v26.maxpat",
+  "actions": [
+   {
+    "label": "Prepare lesson \u00b7 click the full recipe",
+    "command_box": "msetup",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop",
+     "fullreset",
+     "control Automixer bypass",
+     "control Auto_Level on 0",
+     "control Anchor_Mirror 0",
+     "control Anchor_Scale 1",
+     "control Micro_On 0",
+     "control Max_Drift 0",
+     "control Partial_Offset_On 0",
+     "control Partial_Distribution 0",
+     "control Retuning_Mode 0",
+     "control Retune_ms 100",
+     "control Source_Base_Hz 110",
+     "control Semitones 0",
+     "control Cents 0",
+     "control Offset_Hz 0",
+     "control Model_Gain 1",
+     "control Minimum_Hz 20",
+     "control Maximum_Hz 12000",
+     "control Cluster_Hz 0",
+     "control Post_Bypass 0",
+     "control Render_Distribution 0",
+     "control Render_Seed 12345",
+     "control Render_Ramp_ms 100",
+     "control Spatial_Group_Count 2",
+     "control Output_Gain_dB -24",
+     "control Amplitude_Morph_ms 0",
+     "control Anchor_Morph_ms 0",
+     "control Drift_Morph_ms 0",
+     "control Partial_Count 16",
+     "control Amplitude_Shape 4",
+     "control Anchor_Shape 0",
+     "control Drift_Shape 0",
+     "control ADSR_12_Lanes_Smoothing_ms 0",
+     "control ADSR_12_Lanes_Loop 0",
+     "control ADSR_12_Lanes_Duration_ms 4000",
+     "control ADSR_Lane_01_Delay_ms 0",
+     "control ADSR_Lane_01_Breakpoints 16",
+     "control ADSR_Lane_02_Delay_ms 0",
+     "control ADSR_Lane_02_Breakpoints 16",
+     "control ADSR_Lane_03_Delay_ms 0",
+     "control ADSR_Lane_03_Breakpoints 16",
+     "control ADSR_Lane_04_Delay_ms 0",
+     "control ADSR_Lane_04_Breakpoints 16",
+     "control ADSR_Lane_05_Delay_ms 0",
+     "control ADSR_Lane_05_Breakpoints 16",
+     "control ADSR_Lane_06_Delay_ms 0",
+     "control ADSR_Lane_06_Breakpoints 16",
+     "control ADSR_Lane_07_Delay_ms 0",
+     "control ADSR_Lane_07_Breakpoints 16",
+     "control ADSR_Lane_08_Delay_ms 0",
+     "control ADSR_Lane_08_Breakpoints 16",
+     "control ADSR_Lane_09_Delay_ms 0",
+     "control ADSR_Lane_09_Breakpoints 16",
+     "control ADSR_Lane_10_Delay_ms 0",
+     "control ADSR_Lane_10_Breakpoints 16",
+     "control ADSR_Lane_11_Delay_ms 0",
+     "control ADSR_Lane_11_Breakpoints 16",
+     "control ADSR_Lane_12_Delay_ms 0",
+     "control ADSR_Lane_12_Breakpoints 16",
+     "control ADSR_12_Lanes_Shape 6",
+     "control ADSR_12_Lanes_Smoothing_ms 200",
+     "control Amplitude_Morph_ms 500",
+     "control Anchor_Morph_ms 500",
+     "control Drift_Morph_ms 500"
+    ]
+   },
+   {
+    "label": "Listen",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0.1",
+     "trigger"
+    ]
+   },
+   {
+    "label": "Note-in 60",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "note-in 60 100"
+    ]
+   },
+   {
+    "label": "Pitch only",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Source_Base_Hz 220"
+    ]
+   },
+   {
+    "label": "Set slot 5",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Partial_Amplitude 5 0.2"
+    ]
+   },
+   {
+    "label": "Two-second envelopes",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control ADSR_12_Lanes_Duration_ms 2000"
+    ]
+   },
+   {
+    "label": "Trigger",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "trigger"
+    ]
+   },
+   {
+    "label": "Stop the envelopes, preserve the sound",
+    "command_box": "m6",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "alloff"
+    ]
+   },
+   {
+    "label": "Retrigger the same settings",
+    "command_box": "m7",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "note-in 64 100"
+    ]
+   },
+   {
+    "label": "Full reset clears the spectrum",
+    "command_box": "m8",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "fullreset"
+    ]
+   },
+   {
+    "label": "SILENCE ALL FEEDS",
+    "command_box": "m9",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 16,
+  "file": "16_Presets_and_Study_v26.maxpat",
+  "actions": [
+   {
+    "label": "Check preset engines",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "check"
+    ]
+   },
+   {
+    "label": "Capture in memory",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "sweep"
+    ]
+   },
+   {
+    "label": "Dump preset message",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "dump"
+    ]
+   },
+   {
+    "label": "Trigger recalled sound",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "trigger"
+    ]
+   },
+   {
+    "label": "Capture the whole sound in slot X instead",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphcapture X 1"
+    ]
+   },
+   {
+    "label": "Recall X in half a second",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphto X 0.5"
+    ]
+   },
+   {
+    "label": "SILENCE ALL FEEDS",
+    "command_box": "m6",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "gain 0",
+     "stop"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 17,
+  "file": "17_Spectral_Window_v26.maxpat",
+  "actions": [
+   {
+    "label": "Start an audible 32-partial sound",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphto A 0",
+     "gain 0.1",
+     "control Partial_Count 32",
+     "control Amplitude_Shape 4",
+     "control ADSR_12_Lanes_Shape 1",
+     "trigger"
+    ]
+   },
+   {
+    "label": "View slots 5\u201312",
+    "command_box": "m1",
+    "send": "send Partial_View_v26",
+    "commands": [
+     "display partials 5 12"
+    ]
+   },
+   {
+    "label": "Hear the displayed slots",
+    "command_box": "m2",
+    "send": "send Partial_View_v26",
+    "commands": [
+     "hear 1"
+    ]
+   },
+   {
+    "label": "Randomize the displayed amplitudes",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "control Random_Amplitude bang"
+    ]
+   },
+   {
+    "label": "Restore full spectrum and display",
+    "command_box": "m4",
+    "send": "send Partial_View_v26",
+    "commands": [
+     "display all"
+    ]
+   },
+   {
+    "label": "Stop envelopes",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "alloff"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 18,
+  "file": "18_Morphbank_Capture_v26.maxpat",
+  "actions": [
+   {
+    "label": "Jump to example A",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphto A 0"
+    ]
+   },
+   {
+    "label": "Capture Y with a two-second arrival",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphcapture Y 2"
+    ]
+   },
+   {
+    "label": "Jump to example B",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphto B 0"
+    ]
+   },
+   {
+    "label": "Capture Z with a half-second arrival",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphcapture Z 0.5"
+    ]
+   },
+   {
+    "label": "Start the stored sound",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "trigger"
+    ]
+   },
+   {
+    "label": "Use Y\u2019s saved time",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphto Y"
+    ]
+   },
+   {
+    "label": "Jump to Z",
+    "command_box": "m6",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphto Z 0"
+    ]
+   },
+   {
+    "label": "Take half a second to Y, once",
+    "command_box": "m7",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphto Y 0.5"
+    ]
+   },
+   {
+    "label": "Give Z a new stored time",
+    "command_box": "m8",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphslottime Z 4"
+    ]
+   },
+   {
+    "label": "Open the capture and timing table",
+    "command_box": "m9",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morpheditor"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 19,
+  "file": "19_Morph_Sequence_v26.maxpat",
+  "actions": [
+   {
+    "label": "Enter four destinations with different arrival times",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "sequence set A 0 B 2 A 0.5 B"
+    ]
+   },
+   {
+    "label": "Start the current sound",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "trigger"
+    ]
+   },
+   {
+    "label": "Loop the stored order",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "sequence play"
+    ]
+   },
+   {
+    "label": "Pause in place",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphpause"
+    ]
+   },
+   {
+    "label": "Continue the current transition",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphresume"
+    ]
+   },
+   {
+    "label": "Finish the step and advance",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphfinish"
+    ]
+   },
+   {
+    "label": "Hold the current sound and stop the sequence",
+    "command_box": "m6",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphstop"
+    ]
+   },
+   {
+    "label": "Open the letter table and text editor",
+    "command_box": "m7",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morpheditor"
+    ]
+   },
+   {
+    "label": "Silence the envelopes",
+    "command_box": "m8",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "alloff"
+    ]
+   }
+  ]
+ },
+ {
+  "stage": 20,
+  "file": "20_Bank_Files_v26.maxpat",
+  "actions": [
+   {
+    "label": "Set the demonstration sequence",
+    "command_box": "m0",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "sequence set A 0 B 0.5 A 2"
+    ]
+   },
+   {
+    "label": "Write the current bank and sequence",
+    "command_box": "m1",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphbank write"
+    ]
+   },
+   {
+    "label": "Load the saved JSON bank",
+    "command_box": "m2",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphbank read"
+    ]
+   },
+   {
+    "label": "Inspect the restored table and sequence",
+    "command_box": "m3",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morpheditor"
+    ]
+   },
+   {
+    "label": "Trigger sound and run the restored sequence",
+    "command_box": "m4",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "trigger",
+     "sequence play"
+    ]
+   },
+   {
+    "label": "Stop playback and silence all envelopes",
+    "command_box": "m5",
+    "send": "send Synth_Control_v26",
+    "commands": [
+     "morphstop",
+     "alloff"
+    ]
+   }
+  ]
+ }
+]

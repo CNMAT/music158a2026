@@ -1,0 +1,20 @@
+{
+  "scope": "12-lane JavaScript renderer, both banks at nonzero amplitude",
+  "rounds": 9,
+  "framesPerRound": 512,
+  "pairedFrames": 64,
+  "results": [
+    {
+      "condition": "v25 / 160",
+      "medianMs": 0.1509
+    },
+    {
+      "condition": "v25 / 128",
+      "medianMs": 0.1238
+    },
+    {
+      "condition": "v26 / 128",
+      "medianMs": 0.1152
+    }
+  ]
+}

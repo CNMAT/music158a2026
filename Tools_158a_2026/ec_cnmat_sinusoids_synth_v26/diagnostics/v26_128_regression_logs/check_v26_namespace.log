@@ -1,0 +1,8 @@
+{
+  "documents": 45,
+  "distinctNativeNames": 618,
+  "checks": {
+    "named routing and store objects": 2598,
+    "literal JavaScript named-send sites": 44
+  }
+}

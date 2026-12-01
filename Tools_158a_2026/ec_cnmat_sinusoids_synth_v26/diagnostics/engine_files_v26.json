@@ -1,0 +1,15 @@
+{
+  "model": "cnmat_sinusoid_model_generator_v26_128.js",
+  "partial_memory": "multislider_interpolation_engine_v26_128.js",
+  "envelope_memory": "adsr_multislider_interpolation_engine_v26_128.js",
+  "offset": "partial_offset_crossfade_v26_128.js",
+  "groups": "Partial_Group_Manager_v26_128.js",
+  "auto_level": "auto_level_compensation_v26_128.js",
+  "retuning": "global_retuning_controller_v26_128.js",
+  "transform": "sinusoid_model_transform_v26_128.js",
+  "random": "random_multislider_values_v26_128.js",
+  "stops": "ec_sinusoid_synth_stops_v26_128.js",
+  "detune_shapes": "detune_shape_library_v26_128.js",
+  "shapes": "dynamic_shape_library_weights_v26_128.js",
+  "add_remove": "weighted_partial_add_remove_v26_128.js"
+}

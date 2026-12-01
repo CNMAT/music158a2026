@@ -10,6 +10,7 @@ var navigationQueue=[],navigationReveal=0,navigationGeneration=0;
 function send(){if(window.max&&window.max.outlet)window.max.outlet.apply(window.max,arguments);}
 function status(s){$('status').textContent=s;}
 function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+function maxSampleKey(){return state&&state.maxSampleKey===126?126:127;}
 function noteName(n){return ['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'][n%12]+(Math.floor(n/12)-1);}
 // Candycane colors repeat every octave and follow the sample's root pitch.
 var PITCH_NAMES=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
@@ -41,8 +42,8 @@ function renderAllocation(){
  var group=state.groups.find(function(g){return g.id===gid;}),u=state.allocation&&state.allocation[gid];
  var label=gid===null?'New group':gid===0?'No group':'Group '+(group?numberOf(group):gid);
  if(state.blocked){el.textContent='Automatic placement is unavailable in text mode.';return;}
- if(!u)u={free:128,next:0,shared:0,invalid:false};
- el.textContent='Adding to '+label+' · '+(u.invalid?'Correct invalid key ranges':u.free+' free keys · '+(u.next===null?'Full':'Next: MIDI '+u.next))+(u.shared?' · '+u.shared+' shared keys':'');
+ if(!u)u={free:maxSampleKey()+1,next:0,shared:0,invalid:false};
+ el.textContent='Adding to '+label+' · '+(u.invalid?'Correct invalid key ranges':u.free+' free keys · '+(u.next===null?'Full':'Next: MIDI '+u.next))+(u.shared?' · '+u.shared+' shared keys':'')+(maxSampleKey()===126?' · MIDI 127: All Stop':'');
 }
 function editing(){return !state||busy||!!state.blocked;}
 function controls(){
@@ -73,8 +74,8 @@ function commitFields(next){
  var r=current(),draft=fieldDraft(),keys=Object.keys(draft),changes={};
  if(!r||!keys.length){if(next)next();return true;}
  for(var i=0;i<keys.length;i++){
-  var k=keys[i],s=draft[k],v=Number(s),min=/vel/.test(k)?1:0;
-  if(s===''||!Number.isInteger(v)||v<min||v>127){status(k+' must be an integer '+min+'–127. Correct the value, or press Escape to restore it.');return false;}
+  var k=keys[i],s=draft[k],v=Number(s),min=/vel/.test(k)?1:0,max=/^(lokey|hikey)$/.test(k)?maxSampleKey():127;
+  if(s===''||!Number.isInteger(v)||v<min||v>max){status(k+' must be an integer '+min+'–'+max+'. '+(max===126?'MIDI 127 is All Stop. ':'')+'Correct the value, or press Escape to restore it.');return false;}
   changes[k]=v;
  }
  var proposed=Object.assign({},r,changes);
@@ -204,9 +205,9 @@ canvas.addEventListener('pointermove',function(e){
  if(!drag){var h=hit(p);canvas.style.cursor=p.y>=kby?'pointer':!h?'default':h.kind==='move'?'grab':h.kind==='root'?'ew-resize':['left','right'].includes(h.kind)?'ew-resize':'ns-resize';return;}
  var r=Object.assign({},drag.original),dk=Math.round((p.x-drag.start.x)/cw),dv=Math.round((drag.start.y-p.y)/gh*127);
  if(drag.kind==='move'){
-   var lo=-r.lokey,hi=127-r.hikey;if($('moveRoot').checked&&Number.isFinite(r.pitch_keycenter)){lo=Math.max(lo,-r.pitch_keycenter);hi=Math.min(hi,127-r.pitch_keycenter);}dk=clamp(dk,lo,hi);dv=clamp(dv,1-r.lovel,127-r.hivel);r.lokey+=dk;r.hikey+=dk;r.lovel+=dv;r.hivel+=dv;if($('moveRoot').checked&&Number.isFinite(r.pitch_keycenter))r.pitch_keycenter+=dk;
+   var lo=-r.lokey,hi=maxSampleKey()-r.hikey;if($('moveRoot').checked&&Number.isFinite(r.pitch_keycenter)){lo=Math.max(lo,-r.pitch_keycenter);hi=Math.min(hi,127-r.pitch_keycenter);}dk=clamp(dk,lo,hi);dv=clamp(dv,1-r.lovel,127-r.hivel);r.lokey+=dk;r.hikey+=dk;r.lovel+=dv;r.hivel+=dv;if($('moveRoot').checked&&Number.isFinite(r.pitch_keycenter))r.pitch_keycenter+=dk;
  }else if(drag.kind==='left')r.lokey=clamp(r.lokey+dk,0,r.hikey);
- else if(drag.kind==='right')r.hikey=clamp(r.hikey+dk,r.lokey,127);
+ else if(drag.kind==='right')r.hikey=clamp(r.hikey+dk,r.lokey,maxSampleKey());
  else if(drag.kind==='top')r.hivel=clamp(r.hivel+dv,r.lovel,127);
  else if(drag.kind==='bottom')r.lovel=clamp(r.lovel+dv,1,r.hivel);
  else if(drag.kind==='root')r.pitch_keycenter=keyAt(p);

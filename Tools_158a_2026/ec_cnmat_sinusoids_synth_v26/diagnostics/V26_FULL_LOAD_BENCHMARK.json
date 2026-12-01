@@ -1,0 +1,44 @@
+{
+  "node": "v24.22.3",
+  "platform": "linux",
+  "arch": "x64",
+  "framesPerRound": 160,
+  "measuredRounds": 9,
+  "pairedParityFrames": 64,
+  "results": [
+    {
+      "condition": "v25 / 160",
+      "oscillatorSlots": 640,
+      "medianMsPerFrame": 0.6156,
+      "rangeMsPerFrame": [
+        0.5986,
+        0.9456
+      ]
+    },
+    {
+      "condition": "v25 / 128",
+      "oscillatorSlots": 640,
+      "medianMsPerFrame": 0.4983,
+      "rangeMsPerFrame": [
+        0.4677,
+        0.612
+      ]
+    },
+    {
+      "condition": "v26 / 128",
+      "oscillatorSlots": 512,
+      "medianMsPerFrame": 0.3776,
+      "rangeMsPerFrame": [
+        0.3556,
+        0.431
+      ]
+    }
+  ],
+  "v26ExclusiveStagePercent": {
+    "Offset banks and contribution map": 32.4,
+    "Perceptual level compensation": 17.6,
+    "12-lane model assembly": 14.6,
+    "Retuning and spectral merge": 30.8,
+    "Generator and micro-drift": 4.6
+  }
+}

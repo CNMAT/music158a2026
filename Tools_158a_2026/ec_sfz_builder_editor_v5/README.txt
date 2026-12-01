@@ -1,4 +1,4 @@
-EC SFZ Builder / Editor v5 — no patch save on close
+EC SFZ Builder / Editor v5 — default All Stop instrument
 
 GET STARTED
 Close any open older builder. Extract this entire folder into a fresh location.
@@ -9,6 +9,47 @@ beside the patch. The Opcode Browser is also available at the top level.
 The builder opens with a blank instrument. Load a sound folder, choose a group,
 and add samples. Enable Audio to audition. Automatic preview uses the current
 instrument; use the main page's save controls to save your authored SFZ file.
+
+DEFAULT NEW INSTRUMENT: ALL STOP
+Startup and New blank SFZ file now use this structure:
+
+<global>
+volume=0.0
+ampeg_release=0.2
+off_by=999
+off_mode=fast
+
+// Your Existing Sample Groups and Regions
+
+// ALL STOP — MIDI note 127
+<group>
+group=999
+off_by=0
+
+<region>
+key=127
+trigger=attack
+sample=*silence
+end=-1
+
+New sample groups and regions appear beneath the sample-section comment and
+before the All Stop footer. The footer is included in compiled, saved and
+preview SFZ text; it is not an editable sample row or import destination.
+Your first sample group and region still have editor ID 1. The SFZ group=999
+opcode is a choke number, not an editor group ID.
+
+Send MIDI note 127 with a nonzero velocity (for example 100) to stop the sample
+voices using the fast choke behavior, including long one-shots. Use the Note
+box, mapper keyboard or external MIDI input to send it. No sample file is
+needed for the silent stop region. Normal note releases keep ampeg_release=0.2.
+MIDI 127 is reserved in each group; sample mappings use 0–126. Check reports
+local off_by/off_mode overrides that could change the stopping behavior.
+
+Only new instruments get this template automatically. Opening an existing SFZ
+preserves its programming. The builder recognizes the unchanged final All Stop
+block when reopening its saved files; keep that heading and block at the end.
+If you deliberately customize or remove it in SFZ Program, it becomes ordinary
+SFZ text and the automatic footer/reservation no longer applies.
 
 GRAPHIC MAPPER: ARROW SELECTION
 With the mapper focused, Left / Right selects the previous / next mapped sample
@@ -24,11 +65,13 @@ Valid mapping edits are applied before changing selection; invalid drafts stay
 in place for correction. Click the piano keyboard to audition notes.
 
 AUTOMATIC SAMPLE PLACEMENT
-  Group 1: MIDI 0, 1, 2 ... 127
-  Group 2: MIDI 127, 126, 125 ... 0
+  Group 1: MIDI 0, 1, 2 ... 126
+  Group 2: MIDI 126, 125, 124 ... 0
   Group 3: MIDI 84, 83, 82 ... 0
-  Group 4 and later: MIDI 0, 1, 2 ... 127
+  Group 4 and later: MIDI 0, 1, 2 ... 126
 
+These ranges apply to the new All Stop template. Existing instruments without
+that footer retain MIDI 127 for samples and group 2 starts at 127.
 These are the group numbers displayed in the editor, in document order.
 New additions skip every occupied key range within the destination group,
 regardless of velocity. Group 3 stops at 0; it does not wrap to keys above 84.

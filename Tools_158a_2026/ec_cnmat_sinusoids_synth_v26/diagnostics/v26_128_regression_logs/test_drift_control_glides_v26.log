@@ -1,0 +1,1 @@
+PASS: 2000 ms audio and viewport glides at 128 partials, independent deadlines, rapid retargets, zero and clipped endpoints, preset resume, canceled callbacks, one update per shared grain.

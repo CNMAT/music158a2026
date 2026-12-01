@@ -1,0 +1,23 @@
+{
+  "result": "PASS",
+  "assertions": 781,
+  "lanes": 12,
+  "scenarios": [
+    "zero bypass",
+    "positive delay",
+    "manual and addressed trigger",
+    "pending-time edits",
+    "latest-trigger replacement",
+    "zero-trigger cancellation",
+    "Stop cancels waiting start",
+    "loop restart delay",
+    "10 ms return lists and matched endpoints",
+    "loop toggles, edit-during-delay and retriggers",
+    "Stop cancels waiting loop",
+    "independent instances",
+    "row fits existing 362px bpatchers"
+  ],
+  "limitations": [
+    "Executes saved patchcords with a modeled message scheduler; no native Max GUI, scheduler or audio execution."
+  ]
+}

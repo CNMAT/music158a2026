@@ -1,6 +1,32 @@
 EC SFZ Builder / Editor v5 — release notes
 
-CURRENT: STARTUP REPAIR 2
+CURRENT: DEFAULT ALL STOP TEMPLATE
+Startup and New blank use volume=0.0, ampeg_release=0.2, off_by=999 and
+off_mode=fast in <global>. New sample blocks go under the comment
+"Your Existing Sample Groups and Regions", before the final MIDI-127 stop
+block (group=999, off_by=0; key=127, trigger=attack, sample=*silence, end=-1).
+The canonical footer is retained outside editable sample nodes so imports,
+duplicates, scope menus, numbering, Clear all samples and Undo keep it intact.
+It is serialized into preview, compile and saved SFZ output and recognized
+again on reopen. Edited/unknown footers remain ordinary, preserved SFZ text.
+
+With this footer active, automatic placement and duplicates reserve MIDI 127
+in every group; group 2 starts at 126. Mapper range edits cannot extend onto
+127, while the piano keyboard can still send note 127 for All Stop. Check
+rejects sample ranges covering 127 and warns when off_by/off_mode overrides
+or a sample's group=999 assignment change the stopping behavior. The end
+validator accepts the documented -1 value used by the silent stop region.
+Existing SFZ files without the template retain their original mapping behavior.
+
+The supplied patch had saved file:// HTML addresses again. These seven saved
+URLs are reset to about:blank; startup loads the actual local Support files.
+Main patch geometry, colors, audio/MIDI wires, demo/tutorial instruments and
+samples are retained. Controller and browser source changes are included;
+the root controller is rebuilt from Support. See Tests/all_stop.cjs for the
+new regression coverage. All 71 controller, allocation, startup, file I/O and
+All Stop checks passed. Native Max/sfizz audio still requires testing in Max.
+
+PREVIOUS: STARTUP REPAIR 2
 The first repair delayed support includes. Max could emit jit.cellblock/list
 and opcode-selection events before those helpers were loaded, causing the
 reported "isPane is not defined" errors. This repair replaces runtime includes

@@ -1,0 +1,38 @@
+PASS • All 128 equal-tempered MIDI keys (double and float32), rounded Hz entries, cents either side of a key, microtones, negative cents, invalid input, saved graph, retune, glide, preset restore and morph.
+node:assert:152
+  throw new AssertionError(obj);
+  ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+    [
++     'keyboard-startup-display-v26',
+-     'syn-load-base',
+      0
+    ],
+    [
++     'syn-load-base',
+-     'keyboard-startup-display-v26',
+      0
+    ]
+  ]
+
+    at Object.<anonymous> (/workspace/scratch/bcb6ac130314/alcwork/ec_cnmat_sinusoids_synth_v26/diagnostics/test_f0_midi_cents_v26.cjs:73:8)
+    at Module._compile (node:internal/modules/cjs/loader:1929:14)
+    at Object..js (node:internal/modules/cjs/loader:2060:10)
+    at Module.load (node:internal/modules/cjs/loader:1651:32)
+    at Module._load (node:internal/modules/cjs/loader:1443:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [ [ 'keyboard-startup-display-v26', 0 ], [ 'syn-load-base', 0 ] ],
+  expected: [ [ 'syn-load-base', 0 ], [ 'keyboard-startup-display-v26', 0 ] ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.3

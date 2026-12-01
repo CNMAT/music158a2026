@@ -3,7 +3,7 @@ var auditionFileName='.ec_sfz_preview_'+new Date().getTime()+'_'+Math.floor(Math
 var auditionPath='',auditionTempPath='',auditionSignature='',auditionIssue='',auditionIsPreview=false;
 var midiDevices=[],midiDevice='',midiRefreshChoice='',midiRefreshEnabled=0,midiListTask=null;
 
-function blankDocument(){return C.parse('// New SFZ instrument\n// Blank table values inherit settings or use sampler defaults.\n\n<global>\nvolume=0.0\nampeg_release=0.2\n');}
+function blankDocument(){return C.newDocument();}
 function resolvedFilePath(path){
     // File.foldername is Max's resolved absolute parent folder. Do not pass a
     // Tempfolder: alias to sfizz or depend on a synchronous message returning
@@ -101,6 +101,7 @@ function auditionSync(){
 }
 function auditionHint(p,v){
     if(!loadedPath){status(auditionIssue||'Load a sound folder and Add samples, then enable Audio.');return;}
+    if(doc.allStopFooter&&p===127&&v>0){status('All Stop — MIDI 127.');return;}
     if(doc.blocked.length)return;
     var regs=C.regions(doc),mapped=false,i,o;
     for(i=0;i<regs.length;i++){

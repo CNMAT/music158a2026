@@ -1,0 +1,306 @@
+{
+ "source_archive": "ec_cnmat_sinusoids_synth_v24_160r2(1).zip",
+ "source_archive_sha256": "49362f3e96cfc6e9411f9e3213fbc7068d48d7df1b199b8e167981c86234ee06",
+ "files": [
+  {
+   "original": "ec_sinusoid_synth_stops_research_v26.maxpat",
+   "packaged": "patchers/ec_sinusoid_synth_stops_research_v26.maxpat"
+  },
+  {
+   "original": "Example_Timed_Score_v26.maxpat",
+   "packaged": "patchers/Example_Timed_Score_v26.maxpat"
+  },
+  {
+   "original": "synth_controller_v26_128.js",
+   "packaged": "patchers/synth_controller_v26_128.js"
+  },
+  {
+   "original": "ADSR_Lane_08_v26.maxpat",
+   "packaged": "patchers/ADSR_Lane_08_v26.maxpat"
+  },
+  {
+   "original": "ec_sinusoid_synth_stops_v26_128.js",
+   "packaged": "patchers/ec_sinusoid_synth_stops_v26_128.js"
+  },
+  {
+   "original": "detune_shape_library_v26_128.js",
+   "packaged": "patchers/detune_shape_library_v26_128.js"
+  },
+  {
+   "original": "ADSR_Lane_05_v26.maxpat",
+   "packaged": "patchers/ADSR_Lane_05_v26.maxpat"
+  },
+  {
+   "original": "auto_level_compensation_v26_128.js",
+   "packaged": "patchers/auto_level_compensation_v26_128.js"
+  },
+  {
+   "original": "random_multislider_values_v26_128.js",
+   "packaged": "patchers/random_multislider_values_v26_128.js"
+  },
+  {
+   "original": "ADSR_Lane_11_v26.maxpat",
+   "packaged": "patchers/ADSR_Lane_11_v26.maxpat"
+  },
+  {
+   "original": "multislider_interpolation_engine_v26_128.js",
+   "packaged": "patchers/multislider_interpolation_engine_v26_128.js"
+  },
+  {
+   "original": "ADSR_LANE_PANEL_v26.maxpat",
+   "packaged": "patchers/ADSR_LANE_PANEL_v26.maxpat"
+  },
+  {
+   "original": "weighted_partial_add_remove_v26_128.js",
+   "packaged": "patchers/weighted_partial_add_remove_v26_128.js"
+  },
+  {
+   "original": "VALIDATION_v26.json",
+   "packaged": "diagnostics/VALIDATION_v26.json"
+  },
+  {
+   "original": "adsr_multislider_interpolation_engine_v26_128.js",
+   "packaged": "patchers/adsr_multislider_interpolation_engine_v26_128.js"
+  },
+  {
+   "original": "Partial_Group_Manager_reference_v26_128.js",
+   "packaged": "patchers/Partial_Group_Manager_reference_v26_128.js"
+  },
+  {
+   "original": "ADSR_Lane_07_v26.maxpat",
+   "packaged": "patchers/ADSR_Lane_07_v26.maxpat"
+  },
+  {
+   "original": "_ec_sinusoids_synth_v26.maxpat",
+   "packaged": "patchers/_ec_sinusoids_synth_v26_128_main.maxpat"
+  },
+  {
+   "original": "ADSR_Lane_02_v26.maxpat",
+   "packaged": "patchers/ADSR_Lane_02_v26.maxpat"
+  },
+  {
+   "original": "partial_offset_crossfade_v26_128.js",
+   "packaged": "patchers/partial_offset_crossfade_v26_128.js"
+  },
+  {
+   "original": "sinusoid_model_transform_v26_128.js",
+   "packaged": "patchers/sinusoid_model_transform_v26_128.js"
+  },
+  {
+   "original": "cnmat_sinusoid_model_generator_v26_128.js",
+   "packaged": "patchers/cnmat_sinusoid_model_generator_v26_128.js"
+  },
+  {
+   "original": "VALIDATION_MICRO_DRIFT_v26.json",
+   "packaged": "diagnostics/VALIDATION_MICRO_DRIFT_v26.json"
+  },
+  {
+   "original": "ADSR_Lane_01_v26.maxpat",
+   "packaged": "patchers/ADSR_Lane_01_v26.maxpat"
+  },
+  {
+   "original": "automatic_lines_v26_128.js",
+   "packaged": "patchers/automatic_lines_v26_128.js"
+  },
+  {
+   "original": "Partial_Group_Manager_v26_128.js",
+   "packaged": "patchers/Partial_Group_Manager_v26_128.js"
+  },
+  {
+   "original": "ADSR_Lane_10_v26.maxpat",
+   "packaged": "patchers/ADSR_Lane_10_v26.maxpat"
+  },
+  {
+   "original": "dynamic_shape_library_weights_v26_128.js",
+   "packaged": "patchers/dynamic_shape_library_weights_v26_128.js"
+  },
+  {
+   "original": "Send_Message_Space_v26.maxpat",
+   "packaged": "patchers/Send_Message_Space_v26.maxpat"
+  },
+  {
+   "original": "multislider_interpolation_engine_add_restore_v26_128.js",
+   "packaged": "patchers/multislider_interpolation_engine_add_restore_v26_128.js"
+  },
+  {
+   "original": "ADSR_Lane_09_v26.maxpat",
+   "packaged": "patchers/ADSR_Lane_09_v26.maxpat"
+  },
+  {
+   "original": "ADSR_Lane_04_v26.maxpat",
+   "packaged": "patchers/ADSR_Lane_04_v26.maxpat"
+  },
+  {
+   "original": "adsr_full_on_start_24pts_v26_128.js",
+   "packaged": "patchers/adsr_full_on_start_24pts_v26_128.js"
+  },
+  {
+   "original": "ADSR_Lane_03_v26.maxpat",
+   "packaged": "patchers/ADSR_Lane_03_v26.maxpat"
+  },
+  {
+   "original": "global_retuning_controller_v26_128.js",
+   "packaged": "patchers/global_retuning_controller_v26_128.js"
+  },
+  {
+   "original": "component_index_ruler_v26_128.js",
+   "packaged": "patchers/component_index_ruler_v26_128.js"
+  },
+  {
+   "original": "ADSR_Lane_12_v26.maxpat",
+   "packaged": "patchers/ADSR_Lane_12_v26.maxpat"
+  },
+  {
+   "original": "automatic_lines_v26_128.maxhelp",
+   "packaged": "patchers/automatic_lines_v26_128.maxhelp"
+  },
+  {
+   "original": "weighted_partial_removal_v26_128.js",
+   "packaged": "patchers/weighted_partial_removal_v26_128.js"
+  },
+  {
+   "original": "dynamic_shape_library_v26_128.js",
+   "packaged": "patchers/dynamic_shape_library_v26_128.js"
+  },
+  {
+   "original": "ADSR_Lane_06_v26.maxpat",
+   "packaged": "patchers/ADSR_Lane_06_v26.maxpat"
+  },
+  {
+   "original": "ec_sinusoid_synth_stops_v26.maxpat",
+   "packaged": "patchers/ec_sinusoid_synth_stops_v26.maxpat"
+  },
+  {
+   "original": "Envelope-Shaper_01_v26.maxpat",
+   "packaged": "patchers/Envelope-Shaper_01_v26.maxpat"
+  },
+  {
+   "original": "diagnostics/test_preset_v26.cjs",
+   "packaged": "diagnostics/test_preset_v26.cjs"
+  },
+  {
+   "original": "diagnostics/tests_retuning_accuracy_v26.cjs",
+   "packaged": "diagnostics/tests_retuning_accuracy_v26.cjs"
+  },
+  {
+   "original": "diagnostics/lane_delay_results_v26.json",
+   "packaged": "diagnostics/lane_delay_results_v26.json"
+  },
+  {
+   "original": "diagnostics/tests_octave_families_stage_v26.cjs",
+   "packaged": "diagnostics/tests_octave_families_stage_v26.cjs"
+  },
+  {
+   "original": "diagnostics/automixer_provenance_v26.json",
+   "packaged": "diagnostics/automixer_provenance_v26.json"
+  },
+  {
+   "original": "diagnostics/startup_results_v26.json",
+   "packaged": "diagnostics/startup_results_v26.json"
+  },
+  {
+   "original": "diagnostics/tests_workspace_stage_v26.cjs",
+   "packaged": "diagnostics/tests_workspace_stage_v26.cjs"
+  },
+  {
+   "original": "diagnostics/tests_partial_group_manager_v26.cjs",
+   "packaged": "diagnostics/tests_partial_group_manager_v26.cjs"
+  },
+  {
+   "original": "diagnostics/tests_current_core_v26.cjs",
+   "packaged": "diagnostics/tests_current_core_v26.cjs"
+  },
+  {
+   "original": "diagnostics/engine_files_v26.json",
+   "packaged": "diagnostics/engine_files_v26.json"
+  },
+  {
+   "original": "diagnostics/automixer_test_harness_v26.cjs",
+   "packaged": "diagnostics/automixer_test_harness_v26.cjs"
+  },
+  {
+   "original": "diagnostics/test_engines_v26.cjs",
+   "packaged": "diagnostics/test_engines_v26.cjs"
+  },
+  {
+   "original": "diagnostics/test_keyboard_v26.cjs",
+   "packaged": "diagnostics/test_keyboard_v26.cjs"
+  },
+  {
+   "original": "diagnostics/tests_stage_v26.cjs",
+   "packaged": "diagnostics/tests_stage_v26.cjs"
+  },
+  {
+   "original": "diagnostics/tests_automatic_lines_v26_v26.cjs",
+   "packaged": "diagnostics/tests_automatic_lines_v26_v26.cjs"
+  },
+  {
+   "original": "diagnostics/tests_v26_changes_and_stops_v26.cjs",
+   "packaged": "diagnostics/tests_v26_changes_and_stops_v26.cjs"
+  },
+  {
+   "original": "diagnostics/test_lane_delay_v26.cjs",
+   "packaged": "diagnostics/test_lane_delay_v26.cjs"
+  },
+  {
+   "original": "diagnostics/tests_envelope_shaper01_v26.cjs",
+   "packaged": "diagnostics/tests_envelope_shaper01_v26.cjs"
+  },
+  {
+   "original": "diagnostics/tests_automixer_message_space_v26.cjs",
+   "packaged": "diagnostics/tests_automixer_message_space_v26.cjs"
+  },
+  {
+   "original": "diagnostics/preset_manifest_v26.json",
+   "packaged": "diagnostics/preset_manifest_v26.json"
+  },
+  {
+   "original": "diagnostics/tests_detune_v26.cjs",
+   "packaged": "diagnostics/tests_detune_v26.cjs"
+  },
+  {
+   "original": "diagnostics/current_core_checks_results_v26.json",
+   "packaged": "diagnostics/current_core_checks_results_v26.json"
+  },
+  {
+   "original": "diagnostics/tests_score_execution_v26.cjs",
+   "packaged": "diagnostics/tests_score_execution_v26.cjs"
+  },
+  {
+   "original": "diagnostics/test_startup_v26.cjs",
+   "packaged": "diagnostics/test_startup_v26.cjs"
+  },
+  {
+   "original": "diagnostics/keyboard_results_v26.json",
+   "packaged": "diagnostics/keyboard_results_v26.json"
+  },
+  {
+   "original": "diagnostics/tests_copy_amplitudes_v26.cjs",
+   "packaged": "diagnostics/tests_copy_amplitudes_v26.cjs"
+  },
+  {
+   "original": "diagnostics/preset_results_v26.json",
+   "packaged": "diagnostics/preset_results_v26.json"
+  },
+  {
+   "original": "diagnostics/engine_results_v26.json",
+   "packaged": "diagnostics/engine_results_v26.json"
+  },
+  {
+   "original": "diagnostics/tests_automixer_integration_v26.cjs",
+   "packaged": "diagnostics/tests_automixer_integration_v26.cjs"
+  },
+  {
+   "original": "diagnostics/tests_seeded_micro_drift_v26.cjs",
+   "packaged": "diagnostics/tests_seeded_micro_drift_v26.cjs"
+  },
+  {
+   "original": "diagnostics/automixer_message_examples_v26.json",
+   "packaged": "diagnostics/automixer_message_examples_v26.json"
+  },
+  {
+   "original": "diagnostics/tests_micro_drift_v26.cjs",
+   "packaged": "diagnostics/tests_micro_drift_v26.cjs"
+  }
+ ]
+}

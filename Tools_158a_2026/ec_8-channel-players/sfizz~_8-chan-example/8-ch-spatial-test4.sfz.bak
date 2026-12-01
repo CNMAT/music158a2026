@@ -1,0 +1,96 @@
+// New SFZ instrument
+// MIDI 127: All Stop (note-on, velocity 1-127).
+
+<global>
+volume=0.0
+ampeg_release=0.2
+off_by=999
+off_mode=fast
+
+// Your Existing Sample Groups and Regions
+
+<group> // Group ID 1
+ // Imported samples
+
+<region> // Region ID 1; Group ID 1
+sample=Room_take04_chan1.wav
+key=0
+lovel=1
+hivel=127
+loop_mode=one_shot
+
+output=0 // Stereo pair index: 0=ch1/2, 1=ch3/4, 2=ch5/6, 3=ch7/8.
+
+<region> // Region ID 2; Group ID 1
+sample=Room_take04_chan2.wav
+key=1
+lovel=1
+hivel=127
+loop_mode=one_shot
+
+output=1 // Stereo pair index: 0=ch1/2, 1=ch3/4, 2=ch5/6, 3=ch7/8.
+
+<region> // Region ID 3; Group ID 1
+sample=Room_take04_chan3.wav
+key=2
+lovel=1
+hivel=127
+loop_mode=one_shot
+
+output=2 // Stereo pair index: 0=ch1/2, 1=ch3/4, 2=ch5/6, 3=ch7/8.
+
+<region> // Region ID 4; Group ID 1
+sample=Room_take04_chan4.wav
+key=3
+lovel=1
+hivel=127
+loop_mode=one_shot
+
+output=3 // Stereo pair index: 0=ch1/2, 1=ch3/4, 2=ch5/6, 3=ch7/8.
+
+<region> // Region ID 5; Group ID 1
+sample=Room_take04_chan5.wav
+key=4
+lovel=1
+hivel=127
+loop_mode=one_shot
+
+output=4 // Stereo pair index: 0=ch1/2, 1=ch3/4, 2=ch5/6, 3=ch7/8.
+
+<region> // Region ID 6; Group ID 1
+sample=Room_take04_chan6.wav
+key=5
+lovel=1
+hivel=127
+loop_mode=one_shot
+
+output=5 // Stereo pair index: 0=ch1/2, 1=ch3/4, 2=ch5/6, 3=ch7/8.
+
+<region> // Region ID 7; Group ID 1
+sample=Room_take04_chan7.wav
+key=6
+lovel=1
+hivel=127
+loop_mode=one_shot
+
+output=6 // Stereo pair index: 0=ch1/2, 1=ch3/4, 2=ch5/6, 3=ch7/8.
+
+<region> // Region ID 8; Group ID 1
+sample=Room_take04_chan8.wav
+key=7
+lovel=1
+hivel=127
+loop_mode=one_shot
+
+output=7 // Stereo pair index: 0=ch1/2, 1=ch3/4, 2=ch5/6, 3=ch7/8.
+
+// ALL STOP — MIDI note 127
+<group>
+group=999
+off_by=0
+
+<region>
+key=127
+trigger=attack
+sample=*silence
+end=-1

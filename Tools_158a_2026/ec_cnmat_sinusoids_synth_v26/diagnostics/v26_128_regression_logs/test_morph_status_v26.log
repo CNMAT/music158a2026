@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "checks": 135,
+  "controls": 228,
+  "engines": 25,
+  "user_stores": 14,
+  "engine_requests": 441,
+  "dict_operations": 10845,
+  "limitations": [
+    "Actual v26 JS and manifest with simulated native UI, message outlets and Tasks. No DSP or native GUI execution."
+  ]
+}
+node:assert:152
+  throw new AssertionError(obj);
+  ^
+
+AssertionError [ERR_ASSERTION]: original embedded sound A
++ actual - expected
+
++ 'h5c91fe71'
+- 'h3993eedc'
+
+    at eq (/workspace/scratch/bcb6ac130314/alcwork/ec_cnmat_sinusoids_synth_v26/diagnostics/test_morph_status_v26.cjs:5:27)
+    at Object.<anonymous> (/workspace/scratch/bcb6ac130314/alcwork/ec_cnmat_sinusoids_synth_v26/diagnostics/test_morph_status_v26.cjs:61:3)
+    at Module._compile (node:internal/modules/cjs/loader:1929:14)
+    at Object..js (node:internal/modules/cjs/loader:2060:10)
+    at Module.load (node:internal/modules/cjs/loader:1651:32)
+    at Module._load (node:internal/modules/cjs/loader:1443:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 'h5c91fe71',
+  expected: 'h3993eedc',
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.3

@@ -1,0 +1,134 @@
+{
+  "obj-108|score-shortcut": [
+    32.0,
+    5.5398
+  ],
+  "obj-85|syn-amp-shape-menu": [
+    99.0,
+    2.0
+  ],
+  "rt14-bypass|rt14-bypass-label": [
+    0.0929,
+    19.9115
+  ],
+  "obj-1|obj-111": [
+    19.5576,
+    0.4425
+  ],
+  "obj-111|obj-25": [
+    29.0,
+    0.4425
+  ],
+  "obj-111|obj-50": [
+    29.0,
+    0.4425
+  ],
+  "obj-111|obj-65": [
+    29.0,
+    0.4425
+  ],
+  "obj-111|obj-66": [
+    29.0,
+    0.4425
+  ],
+  "obj-111|obj-67": [
+    29.0,
+    0.4425
+  ],
+  "obj-111|obj-68": [
+    19.7079,
+    0.4425
+  ],
+  "obj-106|syn-count-label": [
+    21.146,
+    3.0664
+  ],
+  "kbd-hz-12|obj-106": [
+    3.4469,
+    14.3407
+  ],
+  "obj-105|syn-count-label": [
+    21.146,
+    3.0664
+  ],
+  "kbd-hz-36|obj-105": [
+    3.4469,
+    14.3407
+  ],
+  "kbd-hz-60|obj-104": [
+    3.4469,
+    14.3407
+  ],
+  "midi-base-v26-input-label|syn-title": [
+    133.8496,
+    1.0044
+  ],
+  "midi-base-v26-refresh|syn-title": [
+    66.3717,
+    1.0044
+  ],
+  "obj-81|syn-title": [
+    5.0576,
+    2.6637
+  ],
+  "edit-envelopes-caption|obj-112": [
+    230.6416,
+    2.6372
+  ],
+  "obj-2|obj-74": [
+    30.0,
+    0.531
+  ],
+  "obj-2|obj-69": [
+    17.7213,
+    0.4425
+  ],
+  "obj-2|obj-70": [
+    29.0,
+    0.4425
+  ],
+  "obj-2|obj-71": [
+    29.0,
+    0.4425
+  ],
+  "obj-2|obj-72": [
+    29.0,
+    0.4425
+  ],
+  "obj-2|obj-73": [
+    29.0,
+    0.4425
+  ],
+  "obj-9|syn-alias-toggle": [
+    1.0,
+    31.0
+  ],
+  "kbd-note-24|syn-count-label": [
+    20.0,
+    3.0664
+  ],
+  "am-ui-title|help-Automixer": [
+    0.2345,
+    22.0
+  ],
+  "partial-offset-v26-ms|partial-offset-v26-presentation-note": [
+    0.0708,
+    20.0
+  ],
+  "amp-viewport-slider|partial-hear-label": [
+    80.7522,
+    1.2389
+  ],
+  "kbd-hz-24|kbd-note-24": [
+    2.3009,
+    14.3407
+  ],
+  "kbd-hz-48|kbd-note-48": [
+    2.3009,
+    14.3407
+  ],
+  "keyboard-f0-cents|keyboard-f0-cents-label": [
+    65.4159,
+    5.0
+  ]
+}

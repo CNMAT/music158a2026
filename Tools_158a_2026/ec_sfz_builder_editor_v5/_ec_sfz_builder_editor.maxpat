@@ -1587,7 +1587,7 @@
                     "presentation": 1,
                     "presentation_rect": [ 282.6074766355139, 98.57009345794393, 883.7149532710284, 129.0 ],
                     "rendermode": 0,
-                    "url": "file://ec_sfz_textpane.html",
+                    "url": "about:blank",
                     "varname": "sample_text"
                 }
             },
@@ -1628,11 +1628,11 @@
             },
             {
                 "box": {
-                    "annotation": "Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Add selected, Add all, and the mapper sample menu use this order. Duplicate to new group preserves the copied mappings.",
+                    "annotation": "Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Add selected, Add all, and the mapper sample menu use this order. Duplicate to new group preserves the copied mappings.",
                     "bgcolor": [ 1.0, 0.69, 0.702, 1.0 ],
                     "fontface": 0,
                     "fontsize": 11.0,
-                    "hint": "Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Add selected, Add all, and the mapper sample menu use this order. Duplicate to new group preserves the copied mappings.",
+                    "hint": "Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Add selected, Add all, and the mapper sample menu use this order. Duplicate to new group preserves the copied mappings.",
                     "id": "obj-42",
                     "linecount": 3,
                     "maxclass": "comment",
@@ -1648,7 +1648,7 @@
             },
             {
                 "box": {
-                    "annotation": "Legacy import setting. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
+                    "annotation": "Legacy import setting. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
                     "bgcolor": [ 1.0, 0.69, 0.702, 1.0 ],
                     "bgfillcolor_angle": 270.0,
                     "bgfillcolor_autogradient": 0.0,
@@ -1658,7 +1658,7 @@
                     "bgfillcolor_proportion": 0.39,
                     "bgfillcolor_type": "color",
                     "fontsize": 12.0,
-                    "hint": "Legacy import setting. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
+                    "hint": "Legacy import setting. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
                     "id": "obj-43",
                     "items": [ "Unmapped / edit later", ",", "Single key / one shot", ",", "Pitched splits / full range" ],
                     "maxclass": "umenu",
@@ -1685,11 +1685,11 @@
             },
             {
                 "box": {
-                    "annotation": "Legacy import setting. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
+                    "annotation": "Legacy import setting. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
                     "bgcolor": [ 1.0, 0.69, 0.702, 1.0 ],
                     "fontface": 0,
                     "fontsize": 11.0,
-                    "hint": "Legacy import setting. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
+                    "hint": "Legacy import setting. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
                     "id": "obj-45",
                     "maxclass": "comment",
                     "numinlets": 1,
@@ -1701,7 +1701,7 @@
             },
             {
                 "box": {
-                    "annotation": "Legacy import setting. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
+                    "annotation": "Legacy import setting. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
                     "bgcolor": [ 1.0, 0.69, 0.702, 1.0 ],
                     "bgfillcolor_angle": 270.0,
                     "bgfillcolor_autogradient": 0.0,
@@ -1711,7 +1711,7 @@
                     "bgfillcolor_proportion": 0.39,
                     "bgfillcolor_type": "color",
                     "fontsize": 12.0,
-                    "hint": "Legacy import setting. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
+                    "hint": "Legacy import setting. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
                     "id": "obj-46",
                     "items": [ "Start + step", ",", "Filename suffix (C4 / 60)", ",", "WAV smpl metadata" ],
                     "maxclass": "umenu",
@@ -1738,11 +1738,11 @@
             },
             {
                 "box": {
-                    "annotation": "Legacy import setting. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
+                    "annotation": "Legacy import setting. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
                     "bgcolor": [ 1.0, 0.69, 0.702, 1.0 ],
                     "fontface": 0,
                     "fontsize": 11.0,
-                    "hint": "Legacy import setting. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
+                    "hint": "Legacy import setting. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
                     "id": "obj-48",
                     "maxclass": "comment",
                     "numinlets": 1,
@@ -1754,10 +1754,10 @@
             },
             {
                 "box": {
-                    "annotation": "Legacy import setting. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
+                    "annotation": "Legacy import setting. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
                     "bgcolor": [ 1.0, 0.69, 0.702, 1.0 ],
                     "fontsize": 12.0,
-                    "hint": "Legacy import setting. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
+                    "hint": "Legacy import setting. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
                     "id": "obj-49",
                     "maxclass": "number",
                     "maximum": 127,
@@ -1785,11 +1785,11 @@
             },
             {
                 "box": {
-                    "annotation": "Legacy import setting. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
+                    "annotation": "Legacy import setting. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
                     "bgcolor": [ 1.0, 0.69, 0.702, 1.0 ],
                     "fontface": 0,
                     "fontsize": 11.0,
-                    "hint": "Legacy import setting. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
+                    "hint": "Legacy import setting. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
                     "id": "obj-51",
                     "maxclass": "comment",
                     "numinlets": 1,
@@ -1801,10 +1801,10 @@
             },
             {
                 "box": {
-                    "annotation": "Legacy import setting. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
+                    "annotation": "Legacy import setting. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
                     "bgcolor": [ 1.0, 0.69, 0.702, 1.0 ],
                     "fontsize": 12.0,
-                    "hint": "Legacy import setting. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
+                    "hint": "Legacy import setting. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Edit key ranges and roots in the Region Table or Graphic Mapper after adding.",
                     "id": "obj-52",
                     "maxclass": "number",
                     "maximum": 127,
@@ -1934,10 +1934,10 @@
             },
             {
                 "box": {
-                    "annotation": "Add the selected sample to the selected scope’s group. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. If the scope is global/control, use the first group; create one if needed. Uses the Velocity range and one-shot playback.",
+                    "annotation": "Add the selected sample to the selected scope’s group. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. If the scope is global/control, use the first group; create one if needed. Uses the Velocity range and one-shot playback.",
                     "bgcolor": [ 1.0, 0.69, 0.702, 1.0 ],
                     "fontsize": 12.0,
-                    "hint": "Add the selected sample to the selected scope’s group. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. If the scope is global/control, use the first group; create one if needed. Uses the Velocity range and one-shot playback.",
+                    "hint": "Add the selected sample to the selected scope’s group. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. If the scope is global/control, use the first group; create one if needed. Uses the Velocity range and one-shot playback.",
                     "id": "obj-60",
                     "maxclass": "textbutton",
                     "numinlets": 1,
@@ -1967,10 +1967,10 @@
             },
             {
                 "box": {
-                    "annotation": "Add all listed samples to the selected scope’s group. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Uses the Velocity range and one-shot playback. If the whole batch will not fit, no samples are added.",
+                    "annotation": "Add all listed samples to the selected scope’s group. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Uses the Velocity range and one-shot playback. If the whole batch will not fit, no samples are added.",
                     "bgcolor": [ 1.0, 0.34902, 0.372549, 1.0 ],
                     "fontsize": 12.0,
-                    "hint": "Add all listed samples to the selected scope’s group. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. Uses the Velocity range and one-shot playback. If the whole batch will not fit, no samples are added.",
+                    "hint": "Add all listed samples to the selected scope’s group. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. Uses the Velocity range and one-shot playback. If the whole batch will not fit, no samples are added.",
                     "id": "obj-62",
                     "maxclass": "textbutton",
                     "numinlets": 1,
@@ -2077,7 +2077,7 @@
                     "presentation": 1,
                     "presentation_rect": [ 5.107476635514018, 620.0, 253.0, 278.0 ],
                     "rendermode": 0,
-                    "url": "file://ec_sfz_textpane.html",
+                    "url": "about:blank",
                     "varname": "reference_text"
                 }
             },
@@ -2353,10 +2353,10 @@
             },
             {
                 "box": {
-                    "annotation": "Create and select an empty group. Add all samples reuses the current Sound Files catalog and follows its placement order. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. No folder reload is needed.",
+                    "annotation": "Create and select an empty group. Add all samples reuses the current Sound Files catalog and follows its placement order. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. No folder reload is needed.",
                     "bgcolor": [ 0.0392156862745098, 0.6039215686274509, 0.7411764705882353, 1.0 ],
                     "fontsize": 12.0,
-                    "hint": "Create and select an empty group. Add all samples reuses the current Sound Files catalog and follows its placement order. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. No folder reload is needed.",
+                    "hint": "Create and select an empty group. Add all samples reuses the current Sound Files catalog and follows its placement order. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. No folder reload is needed.",
                     "id": "obj-82",
                     "maxclass": "textbutton",
                     "numinlets": 1,
@@ -2745,7 +2745,7 @@
                     "presentation": 1,
                     "presentation_rect": [ 1190.0, 194.0, 286.0, 567.0 ],
                     "rendermode": 0,
-                    "url": "file://ec_sfz_textpane.html",
+                    "url": "about:blank",
                     "varname": "editor"
                 }
             },
@@ -2763,7 +2763,7 @@
                     "presentation": 1,
                     "presentation_rect": [ 436.6074766355139, 763.0, 513.0, 37.0 ],
                     "rendermode": 0,
-                    "url": "file://ec_sfz_textpane.html",
+                    "url": "about:blank",
                     "varname": "report"
                 }
             },
@@ -3582,7 +3582,7 @@
                                     "presentation": 1,
                                     "presentation_rect": [ 10.0, 12.0, 1176.0, 770.0 ],
                                     "rendermode": 0,
-                                    "url": "file://ec_sfz_mapper.html",
+                                    "url": "about:blank",
                                     "varname": "mapper_view"
                                 }
                             },
@@ -4688,10 +4688,10 @@
             },
             {
                 "box": {
-                    "annotation": "Use the sounds already listed under Sound Files. Creates a new group and adds all of them, one sample per available key. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. No folder reload is needed. Uses the current velocity range and one-shot playback. Undo removes the new group and its regions.",
+                    "annotation": "Use the sounds already listed under Sound Files. Creates a new group and adds all of them, one sample per available key. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. No folder reload is needed. Uses the current velocity range and one-shot playback. Undo removes the new group and its regions.",
                     "bgcolor": [ 1.0, 0.34902, 0.372549, 1.0 ],
                     "fontsize": 12.0,
-                    "hint": "Use the sounds already listed under Sound Files. Creates a new group and adds all of them, one sample per available key. Group 1: MIDI 0 upward; group 2: 127 downward; group 3: 84 downward to 0; other groups: 0 upward. Occupied keys are skipped. No folder reload is needed. Uses the current velocity range and one-shot playback. Undo removes the new group and its regions.",
+                    "hint": "Use the sounds already listed under Sound Files. Creates a new group and adds all of them, one sample per available key. Group 1: MIDI 0 upward; group 2: highest available key downward (126 when MIDI 127 is All Stop); group 3: 84 downward to 0; other groups: 0 upward. New instruments reserve MIDI 127 for All Stop. Occupied keys are skipped. No folder reload is needed. Uses the current velocity range and one-shot playback. Undo removes the new group and its regions.",
                     "id": "folder-newgroup-button",
                     "maxclass": "textbutton",
                     "numinlets": 1,
@@ -4824,7 +4824,7 @@
                     "presentation": 1,
                     "presentation_rect": [ 284.0, 274.0, 900.3224299065423, 154.0 ],
                     "rendermode": 0,
-                    "url": "file://ec_sfz_table.html",
+                    "url": "about:blank",
                     "varname": "regions_view"
                 }
             },
@@ -4853,7 +4853,7 @@
                     "presentation": 1,
                     "presentation_rect": [ 285.33411214953276, 584.0, 896.3644859813082, 177.0 ],
                     "rendermode": 0,
-                    "url": "file://ec_sfz_table.html",
+                    "url": "about:blank",
                     "varname": "opcodes_view"
                 }
             },

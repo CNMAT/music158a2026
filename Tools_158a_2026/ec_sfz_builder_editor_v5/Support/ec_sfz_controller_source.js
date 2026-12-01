@@ -307,7 +307,7 @@ function dispatch(action,args,text){
         }
         if(action==='new'){
             snapshot();doc=blankDocument();
-            fileName='My-Instrument.sfz';if(catalogDir)baseDir=catalogDir;scopeId=doc.nodes[0].id;selectedRegion=0;clearSampleMemory();renderAll();checkProject();status('New blank instrument. Load a sound folder to begin.');return;
+            fileName='My-Instrument.sfz';if(catalogDir)baseDir=catalogDir;scopeId=doc.nodes[0].id;selectedRegion=0;clearSampleMemory();renderAll();checkProject();status('New blank instrument. Load a sound folder to begin. MIDI 127 is All Stop.');return;
         }
         if(action==='clear_samples'){
             assertModel();snapshot();
@@ -475,7 +475,7 @@ function scanStep(){
 }
 function finishScan(){
     scanBusy=false;scanTask=null;files.sort(function(a,b){var aa=a.toLowerCase(),bb=b.toLowerCase();return aa<bb?-1:aa>bb?1:a<b?-1:a>b?1:0;});
-    renderSampleMenu();showSampleLines();settext('sample_count',files.length+' sounds — paths relative to the SFZ folder');status(files.length?'Folder ready. Add selected and Add all use the destination group’s placement order (1: 0 up; 2: 127 down; 3: 84 down).':'No supported sounds found in this folder.');mapperSync();
+    renderSampleMenu();showSampleLines();settext('sample_count',files.length+' sounds — paths relative to the SFZ folder');status(files.length?'Folder ready. Add selected and Add all use the destination group’s placement order (1: 0 up; 2: '+C.maxSampleKey(doc)+' down; 3: 84 down).'+(doc.allStopFooter?' MIDI 127 is All Stop.':''):'No supported sounds found in this folder.');mapperSync();
 }
 function showSampleLines(){var lines=[];for(var i=0;i<files.length;i++){var p=C.resolve(catalogDir,files[i]);try{p=C.relative(baseDir,p);}catch(e){}lines.push('sample='+p);}paneSampleList(files,lines,catalogDir,'');}
 function validateSampleSelection(version,indices){
@@ -615,7 +615,7 @@ function initialize(){
     clearSampleMemory(true);renderAll();undoStack=[];
     midiDevices=[];midiDevice='';midiEnabled=0;msg('midi_gate','int',0);msg('midi_notein','port','none');msg('midi_refresh','bang');
     status('Blank instrument. Load a sound folder, Add samples, enable Audio, then play.');
-    report('Placement: group 1 starts at 0 upward; group 2 at 127 downward; group 3 at 84 downward. Audition updates automatically.\nCompile table edits; Apply text for handwritten edits. Save keeps your SFZ.');
+    report('Placement: group 1 starts at 0 upward; group 2 at 126 downward; group 3 at 84 downward. MIDI 127 is reserved for All Stop. Audition updates automatically.\nCompile table edits; Apply text for handwritten edits. Save keeps your SFZ.');
 }
 function close(){if(!initialized)return;if(midiListTask)midiListTask.cancel();panic();cancelscan();if(paneTimer)paneTimer.cancel();}
 function notifydeleted(){if(!initialized)return;if(midiListTask)midiListTask.cancel();if(mapperWatchdog)mapperWatchdog.cancel();if(paneTimer)paneTimer.cancel();for(var i=0;i<noteJobs.length;i++)noteJobs[i].cancel();cancelscan();}

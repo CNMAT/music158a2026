@@ -31,7 +31,7 @@ function mapperState(){
     for(gid in usage)if(usage.hasOwnProperty(gid)){
         u=usage[gid];allocation[gid]={regions:u.regions,free:u.available.length,next:u.available.length?u.available[0]:null,start:u.start,step:u.step,shared:u.shared,invalid:!!u.invalid.length};
     }
-    return {revision:mapperRevision,reset:mapperResetSerial,regions:regions,groups:groups,selected:selectedRegion,allocation:allocation,
+    return {revision:mapperRevision,reset:mapperResetSerial,regions:regions,groups:groups,selected:selectedRegion,allocation:allocation,maxSampleKey:C.maxSampleKey(doc),
         scopeGroup:scopeId&&relations[scopeId]?relations[scopeId].group||0:0,
         files:files,catalog:catalogDir,scanning:scanBusy,blocked:doc.blocked.join(' '),warnings:warnings,
         filename:fileName,preview:auditionIsPreview,auditionIssue:auditionIssue,loaded:loadedPath?(auditionIsPreview?'Current instrument':basename(loadedPath)):'',needsLoad:!!loadedPath&&mapperLoadedSource!==C.source(doc),

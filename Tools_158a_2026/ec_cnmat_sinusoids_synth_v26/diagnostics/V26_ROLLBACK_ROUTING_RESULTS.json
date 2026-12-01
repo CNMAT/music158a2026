@@ -1,0 +1,14 @@
+{
+  "documents": 44,
+  "distinctNativeNames": 618,
+  "checks": {
+    "anchor takeover and peak-hold cords checked": 39,
+    "retained original cords verified": 12500,
+    "named routing and store objects": 2593,
+    "retired top-level endpoints or bridge": 34,
+    "keyboard startup cords verified": 4,
+    "detune revision cords verified": 6,
+    "cycle random cords verified": 9,
+    "literal JavaScript named-send sites": 43
+  }
+}

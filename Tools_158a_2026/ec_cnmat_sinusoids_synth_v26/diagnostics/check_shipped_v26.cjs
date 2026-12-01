@@ -1,0 +1,37 @@
+'use strict';
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const h = require('./test_preset_v26.cjs');
+const c = h.ctx;
+const bank = JSON.parse(fs.readFileSync(path.join(h.root,'sinusoids_synth_morphbanks','Sinusoids_Morphbank_AB_v26.json')));
+const validated = c.morphBankDecode(bank);
+c.clear('all');
+for (const letter of ['A','B']) {
+    c.morphslottime(letter,validated.slotSeconds[letter]);
+    c.morphslot(letter,...bank.payload.slots[letter]);
+    assert.equal(c.morphSlotDuration(letter),30);
+}
+const initialEvents=h.outputs.length;
+c.morphjump('A');
+assert.equal(c.morphCurrentSlot,'A');
+c.morphto('B');
+assert.equal(c.morphRun.ms,30000);
+h.setClock(c.morphRun.start+15000);
+c.morphTick();
+assert.equal(c.morphRun.fraction,.5);
+c.morphfinish();
+assert.equal(c.morphCurrentSlot,'B');
+const memoryKey=h.M.engines.find(e=>e.kind==='partial_memory').key;
+const memory=h.liveEngines[memoryKey];
+assert.equal(JSON.stringify(memory.memory), JSON.stringify(validated.slots.B.engines[memoryKey].memory));
+c.morphcue('A','B');
+assert.equal(c.morphRun.slot,'A');
+c.morphfinish();
+c.morphCueTask.fire();
+assert.equal(c.morphRun.slot,'B');
+c.morphcue('stop');
+assert.equal(c.morphRun,null);
+const errors=h.outputs.slice(initialEvents).filter(e=>e[0]===1&&e[1][0]==='error');
+assert.deepEqual(errors,[]);
+console.log('Passed public A/B staging, immediate jump, 30-second transition, exact destination layers, cue advance and stop.');

@@ -1,0 +1,247 @@
+[
+  {
+    "suite": "audit_v26.py",
+    "status": "PASS",
+    "seconds": 2.47
+  },
+  {
+    "suite": "check_v26_namespace.py",
+    "status": "PASS",
+    "seconds": 0.39
+  },
+  {
+    "suite": "check_v26_routes.py",
+    "status": "PASS",
+    "seconds": 0.24
+  },
+  {
+    "suite": "check_shipped_v26.cjs",
+    "status": "PASS",
+    "seconds": 5.13
+  },
+  {
+    "suite": "check_128_renderer.cjs",
+    "status": "PASS",
+    "seconds": 0.28
+  },
+  {
+    "suite": "check_128_presets.cjs",
+    "status": "PASS",
+    "seconds": 4.72
+  },
+  {
+    "suite": "test_anchor_takeover_peak_hold_v26.cjs",
+    "status": "FAIL",
+    "seconds": 0.17
+  },
+  {
+    "suite": "test_audio_zoom_full_model_parity_v26.cjs",
+    "status": "PASS",
+    "seconds": 4.91
+  },
+  {
+    "suite": "test_audio_zoom_v26.cjs",
+    "status": "PASS",
+    "seconds": 2.99
+  },
+  {
+    "suite": "test_auto_level_listening_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.2
+  },
+  {
+    "suite": "test_cycle_random_v26.cjs",
+    "status": "PASS",
+    "seconds": 1.03
+  },
+  {
+    "suite": "test_drift_control_glides_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.59
+  },
+  {
+    "suite": "test_engines_v26.cjs",
+    "status": "PASS",
+    "seconds": 7.83
+  },
+  {
+    "suite": "test_f0_midi_cents_v26.cjs",
+    "status": "FAIL",
+    "seconds": 0.15
+  },
+  {
+    "suite": "test_front_panel_v26.cjs",
+    "status": "FAIL",
+    "seconds": 0.2
+  },
+  {
+    "suite": "test_full_state_morph_v26.cjs",
+    "status": "PASS",
+    "seconds": 8.35
+  },
+  {
+    "suite": "test_keyboard_v26.cjs",
+    "status": "PASS",
+    "seconds": 1.84
+  },
+  {
+    "suite": "test_lane_delay_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.11
+  },
+  {
+    "suite": "test_linked_spectral_views_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.78
+  },
+  {
+    "suite": "test_morph_signal_path_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.29
+  },
+  {
+    "suite": "test_morph_status_v26.cjs",
+    "status": "FAIL",
+    "seconds": 11.86
+  },
+  {
+    "suite": "test_morphbank_rev2_v26.cjs",
+    "status": "PASS",
+    "seconds": 19.72
+  },
+  {
+    "suite": "test_morphbank_v26.cjs",
+    "status": "PASS",
+    "seconds": 40.39
+  },
+  {
+    "suite": "test_offset_glide_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.23
+  },
+  {
+    "suite": "test_partial_amplitude_display_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.21
+  },
+  {
+    "suite": "test_partial_range_numbers_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.67
+  },
+  {
+    "suite": "test_perceptual_balance_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.16
+  },
+  {
+    "suite": "test_preset_v26.cjs",
+    "status": "PASS",
+    "seconds": 1.71
+  },
+  {
+    "suite": "test_probability_offset_defaults_v26.cjs",
+    "status": "FAIL",
+    "seconds": 0.22
+  },
+  {
+    "suite": "test_random_view_range_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.16
+  },
+  {
+    "suite": "test_startup_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.59
+  },
+  {
+    "suite": "test_unified_detune_drift_v26.cjs",
+    "status": "FAIL",
+    "seconds": 0.13
+  },
+  {
+    "suite": "test_upgrade_v26.cjs",
+    "status": "FAIL",
+    "seconds": 6.72
+  },
+  {
+    "suite": "tests_automatic_lines_v26_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.29
+  },
+  {
+    "suite": "tests_automixer_integration_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.26
+  },
+  {
+    "suite": "tests_automixer_message_space_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.28
+  },
+  {
+    "suite": "tests_copy_amplitudes_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.16
+  },
+  {
+    "suite": "tests_current_core_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.11
+  },
+  {
+    "suite": "tests_detune_v26.cjs",
+    "status": "PASS",
+    "seconds": 13.05
+  },
+  {
+    "suite": "tests_envelope_shaper01_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.2
+  },
+  {
+    "suite": "tests_micro_drift_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.28
+  },
+  {
+    "suite": "tests_octave_families_stage_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.17
+  },
+  {
+    "suite": "tests_partial_group_manager_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.14
+  },
+  {
+    "suite": "tests_retuning_accuracy_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.16
+  },
+  {
+    "suite": "tests_score_execution_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.14
+  },
+  {
+    "suite": "tests_seeded_micro_drift_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.7
+  },
+  {
+    "suite": "tests_stage_v26.cjs",
+    "status": "PASS",
+    "seconds": 6.5
+  },
+  {
+    "suite": "tests_v26_changes_and_stops_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.25
+  },
+  {
+    "suite": "tests_workspace_stage_v26.cjs",
+    "status": "PASS",
+    "seconds": 0.32
+  }
+]
